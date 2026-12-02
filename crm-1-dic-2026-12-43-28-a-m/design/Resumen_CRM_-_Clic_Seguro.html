@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline-variant":"#c4c6ce","surface":"#f8f9fb","on-tertiary-fixed":"#002111","inverse-surface":"#2d3133","surface-container-high":"#e6e8ea","outline":"#74777e","tertiary":"#001a0d","error":"#ba1a1a","secondary-fixed":"#c2e8ff","primary-fixed-dim":"#b2c8e9","surface-container":"#eceef0","secondary":"#006688","surface-variant":"#e0e3e5","tertiary-container":"#00311c","error-container":"#ffdad6","surface-container-lowest":"#ffffff","primary-container":"#142b45","secondary-fixed-dim":"#84d0f8","on-primary-fixed-variant":"#334863","surface-tint":"#4a607c","inverse-on-surface":"#eff1f3","surface-container-low":"#f2f4f6","on-tertiary-container":"#36a36f","tertiary-fixed-dim":"#71dba1","on-primary-fixed":"#031c36","on-tertiary-fixed-variant":"#005232","surface-bright":"#f8f9fb","on-secondary":"#ffffff","primary-fixed":"#d3e4ff","on-primary":"#ffffff","surface-container-highest":"#e0e3e5","on-background":"#191c1e","on-primary-container":"#7d93b2","secondary-container":"#8ad5fe","on-secondary-container":"#005d7d","on-error-container":"#93000a","background":"#f8f9fb","on-surface":"#191c1e","inverse-primary":"#b2c8e9","surface-dim":"#d8dadc","on-surface-variant":"#43474d","tertiary-fixed":"#8ef8bc","on-secondary-fixed":"#001e2c","on-tertiary":"#ffffff","primary":"#00162e","on-secondary-fixed-variant":"#004d68","on-error":"#ffffff"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"gutter":"1rem","space-sm":"0.5rem","space-xl":"2rem","margin-md":"1.5rem","space-lg":"1.5rem","margin":"1rem","space-xxs":"0.125rem","space-xs":"0.25rem","space-2xl":"3rem","space-md":"1rem","margin-lg":"2rem","gutter-lg":"1.5rem"},"fontFamily":{"data-mono-sm":["JetBrains Mono"],"headline-md":["Inter"],"body-sm":["Inter"],"label-sm":["Inter"],"label-lg":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"headline-xl":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"data-mono-md":["JetBrains Mono"],"label-md":["Inter"]},"fontSize":{"data-mono-sm":["11px",{"lineHeight":"14px","fontWeight":"500"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-xl":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-sm":["16px",{"lineHeight":"24px","fontWeight":"600"}],"data-mono-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-primary-container z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col h-full overflow-hidden"><div class="p-space-lg flex items-center gap-space-sm bg-primary/20"><div class="w-9 h-9 rounded bg-secondary flex items-center justify-center text-on-secondary shadow-sm"><span class="material-symbols-outlined text-[22px]">shield_with_heart</span></div><div class="flex flex-col"><span class="font-label-lg text-label-lg text-surface tracking-wide uppercase">CLIC SEGURO</span><span class="font-data-mono-sm text-data-mono-sm text-secondary-container tracking-wider uppercase">Módulo CRM LoRa</span></div></div><div class="px-space-md py-space-sm"><div class="bg-primary/40 px-space-sm py-space-xs rounded flex items-center justify-between text-on-primary-container"><span class="font-data-mono-sm text-data-mono-sm flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-pulse"></span>RED LORA V3.2</span><span class="font-data-mono-sm text-data-mono-sm text-surface-tint">915 MHz</span></div></div><nav class="flex-1 px-space-sm py-space-xs overflow-y-auto space-y-space-xxs" data-active-classes="bg-secondary text-on-secondary font-headline-sm rounded"><div class="px-space-sm pt-space-xs pb-space-xxs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Principal</span></div><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-space-xs transition-colors bg-secondary text-on-secondary font-headline-sm rounded" data-path="resumen-crm" href="#"><span class="material-symbols-outlined text-[18px]">dashboard</span>Resumen CRM</a><div class="px-space-sm pt-space-sm pb-space-xxs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Entidades y Contactos</span></div><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-primary-fixed-dim hover:bg-primary hover:text-surface transition-colors font-label-md text-label-md" data-path="clientes-y-organizaciones" href="#"><span class="material-symbols-outlined text-[18px]">domain</span>Clientes y Organizaciones</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-primary-fixed-dim hover:bg-primary hover:text-surface transition-colors font-label-md text-label-md" data-path="contactos-y-usuarios" href="#"><span class="material-symbols-outlined text-[18px]">group</span>Contactos y Usuarios</a><div class="px-space-sm pt-space-sm pb-space-xxs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Gestión Operativa CRM</span></div><a class="flex items-center justify-between px-space-sm py-space-xs rounded text-primary-fixed-dim hover:bg-primary hover:text-surface transition-colors font-label-md text-label-md" data-path="seguimiento-de-incidencias" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">report_problem</span>Seguimiento de Incidencias</div><span class="px-space-xs py-space-xxs bg-error text-on-error rounded font-data-mono-sm text-data-mono-sm font-bold">14</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-primary-fixed-dim hover:bg-primary hover:text-surface transition-colors font-label-md text-label-md" data-path="solicitudes-y-atencion" href="#"><span class="material-symbols-outlined text-[18px]">support_agent</span>Solicitudes y Atención</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-primary-fixed-dim hover:bg-primary hover:text-surface transition-colors font-label-md text-label-md" data-path="comunicaciones-e-historial" href="#"><span class="material-symbols-outlined text-[18px]">forum</span>Comunicaciones e Historial</a><div class="px-space-sm pt-space-sm pb-space-xxs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Calidad y Fidelización</span></div><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-primary-fixed-dim hover:bg-primary hover:text-surface transition-colors font-label-md text-label-md" data-path="satisfaccion-y-feedback" href="#"><span class="material-symbols-outlined text-[18px]">sentiment_satisfied</span>Satisfacción y Feedback</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-primary-fixed-dim hover:bg-primary hover:text-surface transition-colors font-label-md text-label-md" data-path="soporte-postimplementacion" href="#"><span class="material-symbols-outlined text-[18px]">build</span>Soporte Postimplementación</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-primary-fixed-dim hover:bg-primary hover:text-surface transition-colors font-label-md text-label-md" data-path="fidelizacion-y-continuidad" href="#"><span class="material-symbols-outlined text-[18px]">loyalty</span>Fidelización y Continuidad</a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded text-primary-fixed-dim hover:bg-primary hover:text-surface transition-colors font-label-md text-label-md" data-path="reportes-y-analisis-crm" href="#"><span class="material-symbols-outlined text-[18px]">insights</span>Reportes y Análisis CRM</a></nav><div class="p-space-md bg-primary/30"><a class="w-full flex items-center justify-center gap-space-xs px-space-md py-space-sm bg-secondary text-on-secondary rounded font-label-md text-label-md hover:bg-primary transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary-fixed" href="#"><span class="material-symbols-outlined text-[18px]">radar</span>Consola de Monitoreo LoRa</a></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-lg"><div class="flex flex-col"><h1 class="font-label-lg text-label-lg text-primary uppercase font-bold tracking-tight">CLIC SEGURO - MÓDULO CRM &amp; GESTIÓN DE CLIENTES</h1><span class="font-label-sm text-label-sm text-on-surface-variant">Plataforma Institucional Integrada a Red Mesh</span></div><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-space-xxs bg-tertiary-fixed/20 rounded-full"><span class="material-symbols-outlined text-on-tertiary-fixed-variant text-[16px]">sync</span><span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant font-bold uppercase">Sistema CRM Activo - Sincronizado</span></div></div><div class="flex items-center gap-space-md"><a class="hidden lg:flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md rounded border border-outline-variant/30 transition-colors" href="#"><span class="material-symbols-outlined text-[18px] text-secondary">emergency_home</span>Volver a Consola Operativa / Emergencias LoRa</a><div class="flex items-center gap-space-xs"><button class="w-9 h-9 flex items-center justify-center rounded hover:bg-surface-container-high text-on-surface-variant transition-colors relative" title="Notificaciones" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><button class="w-9 h-9 flex items-center justify-center rounded hover:bg-surface-container-high text-on-surface-variant transition-colors" title="Modo Alto Contraste" type="button"><span class="material-symbols-outlined text-[20px]">contrast</span></button></div><div class="h-8 w-[1px] bg-outline-variant/40"></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-bold leading-tight">Lic. Roberto Sánchez</span><span class="font-body-sm text-body-sm text-on-surface-variant leading-tight">Administrador CRM &amp; Soporte</span></div><button class="ml-space-xs flex items-center gap-space-xxs px-space-sm py-space-xs rounded text-error hover:bg-error-container hover:text-on-error-container transition-colors font-label-sm text-label-sm" title="Cerrar Sesión" type="button"><span class="material-symbols-outlined text-[18px]">logout</span><span class="hidden sm:inline">Salir</span></button></div></div></header><main class="relative pt-16 bg-surface min-h-screen w-full px-space-lg py-space-lg"><div class="flex flex-col w-full">
+<!-- Top Context Header Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-md mb-space-lg">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs mb-space-xxs">
+<span class="font-data-mono-sm text-data-mono-sm text-secondary uppercase tracking-widest">TELEMETRÍA CRM // V3.2-LORA</span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">SINK_GATEWAY: ONLINE (CH-04)</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold">Resumen General CRM y Gestión de Relaciones</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+        Supervisión en tiempo real de clientes, organizaciones, solicitudes administrativas e incidencias de servicio en entornos protegidos.
+      </p>
+</div>
+<!-- Actions & Filter Toolbar -->
+<div class="flex flex-wrap items-center gap-space-xs self-start lg:self-center">
+<!-- Period selector -->
+<div class="relative bg-surface-container-low rounded shadow-sm flex items-center px-space-sm py-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary mr-space-xxs">calendar_today</span>
+<select aria-label="Seleccionar periodo" class="bg-transparent font-label-md text-label-md text-primary focus:outline-none cursor-pointer pr-space-sm">
+<option value="30">Últimos 30 días</option>
+<option value="90">Último trimestre</option>
+<option value="365">Año en curso</option>
+</select>
+</div>
+<!-- Quick action buttons -->
+<button class="flex items-center gap-space-xxs px-space-sm py-space-xs bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md rounded shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">download</span>
+<span>Exportar Informe CRM</span>
+</button>
+<button class="flex items-center gap-space-xxs px-space-sm py-space-xs bg-error text-on-error hover:bg-primary-container font-label-md text-label-md rounded shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">add_alert</span>
+<span>+ Registrar Incidencia</span>
+</button>
+<button class="flex items-center gap-space-xxs px-space-md py-space-xs bg-secondary text-on-secondary hover:bg-primary font-label-md text-label-md rounded shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">add_business</span>
+<span>+ Nueva Organización</span>
+</button>
+</div>
+</div>
+<!-- KPI Grid (6 metrics) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-space-sm mb-space-lg">
+<!-- Card 1: Organizaciones -->
+<div class="bg-surface-container-lowest p-space-md rounded shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Organizaciones</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">domain</span>
+</div>
+<div class="flex items-baseline gap-space-xs my-space-xxs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">38</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-tertiary-container font-bold">+4 mes</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant">32 Activas en malla</span>
+<span class="inline-flex items-center gap-1 font-data-mono-sm text-data-mono-sm text-on-tertiary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>84%
+        </span>
+</div>
+</div>
+<!-- Card 2: Contactos Clave -->
+<div class="bg-surface-container-lowest p-space-md rounded shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Contactos Clave</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">groups</span>
+</div>
+<div class="flex items-baseline gap-space-xs my-space-xxs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">184</span>
+<span class="font-data-mono-sm text-data-mono-sm text-secondary">Mesh Users</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Operadores &amp; Guardas</span>
+<span class="material-symbols-outlined text-[16px] text-outline">verified_user</span>
+</div>
+</div>
+<!-- Card 3: Solicitudes Pendientes -->
+<div class="bg-surface-container-lowest p-space-md rounded shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Solicitudes Pend.</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">contact_support</span>
+</div>
+<div class="flex items-baseline gap-space-xs my-space-xxs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">7</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">en cola</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant">3 revisión · 4 asignadas</span>
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+</div>
+</div>
+<!-- Card 4: Incidencias Abiertas -->
+<div class="bg-surface-container-lowest p-space-md rounded shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-error">Incidencias Serv.</span>
+<span class="material-symbols-outlined text-[20px] text-error">warning</span>
+</div>
+<div class="flex items-baseline gap-space-xs my-space-xxs">
+<span class="font-headline-xl text-headline-xl text-error font-bold">5</span>
+<span class="px-space-xs py-space-xxs bg-error-container text-on-error-container font-label-sm text-label-sm rounded uppercase font-bold">2 Alta</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant">3 de prioridad media</span>
+<span class="font-data-mono-sm text-data-mono-sm text-error">0 Críticas</span>
+</div>
+</div>
+<!-- Card 5: Casos Resueltos -->
+<div class="bg-surface-container-lowest p-space-md rounded shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Casos Resueltos</span>
+<span class="material-symbols-outlined text-[20px] text-on-tertiary-container">task_alt</span>
+</div>
+<div class="flex items-baseline gap-space-xs my-space-xxs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">42</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-tertiary-container font-bold">95.4%</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cierre mes corriente</span>
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container">trending_up</span>
+</div>
+</div>
+<!-- Card 6: CSAT -->
+<div class="bg-surface-container-lowest p-space-md rounded shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Índice CSAT</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">thumb_up</span>
+</div>
+<div class="flex items-baseline gap-space-xs my-space-xxs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">4.8</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">/ 5.0</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant">64 valoraciones</span>
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined text-[14px] text-secondary">star</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">star</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">star</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">star</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">star_half</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Central Analytics Grid (3 charts) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md mb-space-lg">
+<!-- Chart 1: Customer Segmentation Donut / Bars (4 cols) -->
+<div class="lg:col-span-4 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Distribución de Clientes</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Por tipología operativa de predio</span>
+</div>
+<span class="px-space-xs py-space-xxs bg-surface-container-low font-data-mono-sm text-data-mono-sm rounded text-primary font-bold">38 TOTAL</span>
+</div>
+<!-- Donut Visual (Inline SVG) -->
+<div class="flex items-center justify-center my-space-sm relative">
+<svg aria-label="Gráfico de distribución circular de organizaciones" class="w-40 h-40 transform -rotate-90" viewbox="0 0 160 160">
+<!-- Total circumference ~ 377 (r=60) -->
+<!-- Background track -->
+<circle class="text-surface-container-high" cx="80" cy="80" fill="transparent" r="60" stroke="currentColor" stroke-width="20"></circle>
+<!-- Segment 1: Parques Naturales (45% -> 169.6) -->
+<circle class="text-secondary" cx="80" cy="80" fill="transparent" r="60" stroke="currentColor" stroke-dasharray="169.6 377" stroke-dashoffset="0" stroke-width="20"></circle>
+<!-- Segment 2: Reservas Ecológicas (25% -> 94.2) -->
+<circle class="text-primary-container" cx="80" cy="80" fill="transparent" r="60" stroke="currentColor" stroke-dasharray="94.2 377" stroke-dashoffset="-169.6" stroke-width="20"></circle>
+<!-- Segment 3: Playas y Zonas Costeras (18% -> 67.8) -->
+<circle class="text-secondary-container" cx="80" cy="80" fill="transparent" r="60" stroke="currentColor" stroke-dasharray="67.8 377" stroke-dashoffset="-263.8" stroke-width="20"></circle>
+<!-- Segment 4: Centros Recreativos (12% -> 45.2) -->
+<circle class="text-on-tertiary-container" cx="80" cy="80" fill="transparent" r="60" stroke="currentColor" stroke-dasharray="45.2 377" stroke-dashoffset="-331.6" stroke-width="20"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+<span class="font-headline-lg text-headline-lg text-primary font-bold">100%</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant uppercase">Malla CRM</span>
+</div>
+</div>
+<!-- Legend breakdown -->
+<div class="space-y-space-xs pt-space-sm">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="text-on-surface">Parques Naturales</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-primary font-bold">45% (17)</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span class="text-on-surface">Reservas Ecológicas</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-primary font-bold">25% (10)</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-secondary-container"></span>
+<span class="text-on-surface">Playas &amp; Zonas Costeras</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-primary font-bold">18% (7)</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-on-tertiary-container"></span>
+<span class="text-on-surface">Centros Recreativos Privados</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-primary font-bold">12% (4)</span>
+</div>
+</div>
+</div>
+<!-- Chart 2: Evolution of Incidents & Requests (5 cols) -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Evolución de Casos y Soporte</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Comparativa mensual: Ingresadas vs. Resueltas</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-2.5 h-2.5 rounded-sm bg-primary-container"></span>Ingresadas
+          </span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-2.5 h-2.5 rounded-sm bg-secondary"></span>Resueltas
+          </span>
+</div>
+</div>
+<!-- Histogram Visualization (SVG bars) -->
+<div class="w-full h-48 flex items-end justify-between gap-space-xs pt-space-md px-space-xxs">
+<!-- Oct -->
+<div class="flex-1 flex flex-col items-center h-full justify-end gap-space-xxs">
+<div class="w-full flex items-end justify-center gap-1 h-36">
+<div class="w-1/2 bg-primary-container rounded-t" style="height: 60%;" title="Oct: 28 Ingresadas"></div>
+<div class="w-1/2 bg-secondary rounded-t" style="height: 55%;" title="Oct: 26 Resueltas"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">OCT</span>
+</div>
+<!-- Nov -->
+<div class="flex-1 flex flex-col items-center h-full justify-end gap-space-xxs">
+<div class="w-full flex items-end justify-center gap-1 h-36">
+<div class="w-1/2 bg-primary-container rounded-t" style="height: 72%;" title="Nov: 34 Ingresadas"></div>
+<div class="w-1/2 bg-secondary rounded-t" style="height: 68%;" title="Nov: 32 Resueltas"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">NOV</span>
+</div>
+<!-- Dic -->
+<div class="flex-1 flex flex-col items-center h-full justify-end gap-space-xxs">
+<div class="w-full flex items-end justify-center gap-1 h-36">
+<div class="w-1/2 bg-primary-container rounded-t" style="height: 85%;" title="Dic: 40 Ingresadas"></div>
+<div class="w-1/2 bg-secondary rounded-t" style="height: 82%;" title="Dic: 39 Resueltas"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">DIC</span>
+</div>
+<!-- Ene -->
+<div class="flex-1 flex flex-col items-center h-full justify-end gap-space-xxs">
+<div class="w-full flex items-end justify-center gap-1 h-36">
+<div class="w-1/2 bg-primary-container rounded-t" style="height: 65%;" title="Ene: 31 Ingresadas"></div>
+<div class="w-1/2 bg-secondary rounded-t" style="height: 63%;" title="Ene: 30 Resueltas"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">ENE</span>
+</div>
+<!-- Feb -->
+<div class="flex-1 flex flex-col items-center h-full justify-end gap-space-xxs">
+<div class="w-full flex items-end justify-center gap-1 h-36">
+<div class="w-1/2 bg-primary-container rounded-t" style="height: 78%;" title="Feb: 37 Ingresadas"></div>
+<div class="w-1/2 bg-secondary rounded-t" style="height: 76%;" title="Feb: 36 Resueltas"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">FEB</span>
+</div>
+<!-- Mar -->
+<div class="flex-1 flex flex-col items-center h-full justify-end gap-space-xxs">
+<div class="w-full flex items-end justify-center gap-1 h-36">
+<div class="w-1/2 bg-primary-container rounded-t" style="height: 94%;" title="Mar: 44 Ingresadas"></div>
+<div class="w-1/2 bg-secondary rounded-t" style="height: 90%;" title="Mar: 42 Resueltas"></div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-secondary font-bold">MAR</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded mt-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-tertiary-container">speed</span>
+<span class="font-body-sm text-body-sm text-on-surface">Ratio medio de resolución trimestral:</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm font-bold text-on-tertiary-container">96.1%</span>
+</div>
+</div>
+<!-- Chart 3: Response Times & Satisfaction Metrics (3 cols) -->
+<div class="lg:col-span-3 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Tiempos y Calidad</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">SLA de soporte en campo</span>
+</div>
+<div class="space-y-space-md my-space-sm">
+<!-- Metric 1: 1st Response -->
+<div class="p-space-sm bg-surface-container-low rounded">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xxs">
+<span class="font-label-sm text-label-sm uppercase">1ª Respuesta</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">timer</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-headline-lg text-headline-lg text-primary font-bold">18 min</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-tertiary-container">SLA &lt; 30m</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full mt-space-xs overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 60%;"></div>
+</div>
+</div>
+<!-- Metric 2: Tech Resolution -->
+<div class="p-space-sm bg-surface-container-low rounded">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xxs">
+<span class="font-label-sm text-label-sm uppercase">Resolución Técnica</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">build</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-headline-lg text-headline-lg text-primary font-bold">4.2 hrs</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-tertiary-container">Meta &lt; 6h</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full mt-space-xs overflow-hidden">
+<div class="bg-on-tertiary-container h-full rounded-full" style="width: 70%;"></div>
+</div>
+</div>
+</div>
+<!-- Quick satisfaction snapshot -->
+<div class="pt-space-xs flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span class="flex items-center gap-space-xxs">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span> Conforme SLA
+        </span>
+<span class="font-data-mono-sm text-data-mono-sm font-bold text-primary">98.2%</span>
+</div>
+</div>
+</div>
+<!-- Bottom Two-Column Operational Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md mb-space-sm">
+<!-- Left Column: Recent Activities & Interactions (7 cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">history_edu</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Actividades e Interacciones Recientes</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bitácora de contactos y gestiones con administradores</span>
+</div>
+</div>
+<button class="font-label-md text-label-md text-secondary hover:text-primary transition-colors" type="button">
+          Ver Historial Completo →
+        </button>
+</div>
+<!-- Activities Feed -->
+<div class="space-y-space-sm">
+<!-- Item 1 -->
+<div class="p-space-md bg-surface-container-low rounded hover:bg-surface-container transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">phone_in_talk</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold truncate">Parque Natural Sierra Verde</span>
+<span class="px-space-xs py-space-xxs bg-surface-container font-data-mono-sm text-data-mono-sm rounded text-on-surface-variant">Llamada</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mt-space-xxs">
+                Visita de soporte preventivo programada
+              </p>
+<div class="flex items-center gap-space-sm mt-space-xxs text-body-sm font-body-sm text-on-surface-variant">
+<span>Contacto: <strong class="text-on-surface">María Fernanda López</strong></span>
+<span>•</span>
+<span>Resp: <strong class="text-on-surface">Lic. Roberto Sánchez</strong></span>
+</div>
+</div>
+</div>
+<div class="flex sm:flex-col items-center sm:items-end justify-between shrink-0">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">Hoy 11:42</span>
+<span class="px-space-xs py-space-xxs bg-tertiary-fixed/30 text-on-tertiary-fixed-variant font-label-sm text-label-sm rounded font-bold uppercase mt-space-xxs">Agendada</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="p-space-md bg-surface-container-low rounded hover:bg-surface-container transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded bg-primary-container text-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">groups_3</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold truncate">Reserva Ecológica Los Pinos</span>
+<span class="px-space-xs py-space-xxs bg-surface-container font-data-mono-sm text-data-mono-sm rounded text-on-surface-variant">Reunión Presencial</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mt-space-xxs">
+                Confirmación de ampliación de cobertura LoRa (3 repetidores)
+              </p>
+<div class="flex items-center gap-space-sm mt-space-xxs text-body-sm font-body-sm text-on-surface-variant">
+<span>Contacto: <strong class="text-on-surface">Carlos Hernández</strong></span>
+<span>•</span>
+<span>Resp: <strong class="text-on-surface">Ing. Javier Morales</strong></span>
+</div>
+</div>
+</div>
+<div class="flex sm:flex-col items-center sm:items-end justify-between shrink-0">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">Ayer 16:15</span>
+<span class="px-space-xs py-space-xxs bg-secondary-fixed/40 text-on-secondary-fixed-variant font-label-sm text-label-sm rounded font-bold uppercase mt-space-xxs">Aprobada</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="p-space-md bg-surface-container-low rounded hover:bg-surface-container transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-lg text-label-lg text-primary font-bold truncate">Administración Playa Azul</span>
+<span class="px-space-xs py-space-xxs bg-surface-container font-data-mono-sm text-data-mono-sm rounded text-on-surface-variant">Correo Electrónico</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mt-space-xxs">
+                Reemplazo de batería en nodo CS-003 coordinado con cuadrilla
+              </p>
+<div class="flex items-center gap-space-sm mt-space-xxs text-body-sm font-body-sm text-on-surface-variant">
+<span>Contacto: <strong class="text-on-surface">Ana Sofía Martínez</strong></span>
+<span>•</span>
+<span>Resp: <strong class="text-on-surface">Lic. Roberto Sánchez</strong></span>
+</div>
+</div>
+</div>
+<div class="flex sm:flex-col items-center sm:items-end justify-between shrink-0">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">24 Mar 09:30</span>
+<span class="px-space-xs py-space-xxs bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded font-bold uppercase mt-space-xxs">Cerrada</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Priority Attention & Follow-ups (5 cols) -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-space-lg rounded shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-error text-[22px]">notification_important</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Atención Prioritaria</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Casos que requieren seguimiento inmediato</span>
+</div>
+</div>
+<span class="px-space-xs py-space-xxs bg-error-container text-on-error-container font-data-mono-sm text-data-mono-sm rounded font-bold">2 PENDIENTES</span>
+</div>
+<!-- Priority Alerts -->
+<div class="space-y-space-sm mb-space-md">
+<!-- Alert 1 -->
+<div class="p-space-md bg-surface-container-low rounded border-l-4 border-secondary flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold uppercase text-secondary">Alerta Preventiva Postimplementación</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">En 48h</span>
+</div>
+<p class="font-label-lg text-label-lg text-primary font-bold">
+              Reserva Ecológica Los Pinos
+            </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Seguimiento de estabilidad de telemetría tras actualización de firmware en gateway central.
+            </p>
+<div class="flex items-center gap-space-xs pt-space-xxs">
+<button class="px-space-sm py-space-xxs bg-surface-container hover:bg-surface-container-high text-primary font-label-sm text-label-sm rounded transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">calendar_month</span> Agendar Llamada
+              </button>
+<button class="px-space-sm py-space-xxs bg-surface-container hover:bg-surface-container-high text-primary font-label-sm text-label-sm rounded transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">visibility</span> Ver Historial
+              </button>
+</div>
+</div>
+<!-- Alert 2 -->
+<div class="p-space-md bg-surface-container-low rounded border-l-4 border-error flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold uppercase text-error">Feedback Pendiente</span>
+<span class="font-data-mono-sm text-data-mono-sm text-error font-bold">Vence Hoy</span>
+</div>
+<p class="font-label-lg text-label-lg text-primary font-bold">
+              Centro Recreativo El Roble
+            </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Evaluación de satisfacción de servicio tras atención a falsa alarma SOS. Encuesta sin completar.
+            </p>
+<div class="flex items-center gap-space-xs pt-space-xxs">
+<button class="px-space-sm py-space-xxs bg-surface-container hover:bg-surface-container-high text-primary font-label-sm text-label-sm rounded transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">send</span> Reenviar Formulario
+              </button>
+<button class="px-space-sm py-space-xxs bg-surface-container hover:bg-surface-container-high text-primary font-label-sm text-label-sm rounded transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">call</span> Marcar Directo
+              </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Action Cards Section -->
+<div class="bg-primary-container p-space-md rounded text-surface">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider font-bold">Herramientas Rápidas de Soporte</span>
+<span class="material-symbols-outlined text-secondary-container text-[18px]">bolt</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs mt-space-sm">
+<button class="flex flex-col items-center justify-center p-space-sm bg-primary/40 hover:bg-primary rounded text-center transition-colors" type="button">
+<span class="material-symbols-outlined text-secondary-container text-[24px] mb-space-xxs">video_call</span>
+<span class="font-label-md text-label-md text-surface font-bold">Iniciar Videollamada</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-primary-container mt-0.5">Sala Encriptada</span>
+</button>
+<button class="flex flex-col items-center justify-center p-space-sm bg-primary/40 hover:bg-primary rounded text-center transition-colors" type="button">
+<span class="material-symbols-outlined text-secondary-container text-[24px] mb-space-xxs">file_present</span>
+<span class="font-label-md text-label-md text-surface font-bold">Ficha Resumen</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-primary-container mt-0.5">PDF Ejecutivo</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>
