@@ -1,0 +1,6 @@
+{
+  "name": "Clic Seguro – Plan de Evaluación",
+  "description": "Presentación interactiva del Plan de Evaluación en 7 Pasos para las interfaces Web, CRM y ERP de Clic Seguro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
