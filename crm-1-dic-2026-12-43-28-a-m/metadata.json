@@ -1,6 +1,0 @@
-{
-  "name": "CLIC SEGURO - Red LoRa de Emergencias y CRM",
-  "description": "Plataforma operativa de monitoreo de emergencias LoRa/ESP32 Mesh, despacho táctico 911 y módulo CRM institucional para áreas protegidas.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
