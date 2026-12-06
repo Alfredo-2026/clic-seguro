@@ -1,6 +1,0 @@
-{
-  "name": "CLIC SEGURO · Centro de Control",
-  "description": "Sistema de monitoreo de nodos LoRa, mapa táctico de cobertura y gestión de emergencias SOS en parques nacionales.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
