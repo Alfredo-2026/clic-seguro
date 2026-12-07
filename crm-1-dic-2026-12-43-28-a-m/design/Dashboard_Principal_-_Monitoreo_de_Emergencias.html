@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary-fixed-dim":"#71dba1","on-secondary-fixed":"#001e2c","error-container":"#ffdad6","surface-bright":"#f8f9fb","primary":"#00162e","on-tertiary-fixed":"#002111","inverse-on-surface":"#eff1f3","outline":"#74777e","on-secondary-fixed-variant":"#004d68","on-secondary-container":"#005d7d","secondary-container":"#8ad5fe","surface-container-low":"#f2f4f6","secondary-fixed":"#c2e8ff","primary-fixed-dim":"#b2c8e9","on-error-container":"#93000a","error":"#ba1a1a","surface-container":"#eceef0","on-primary":"#ffffff","secondary-fixed-dim":"#84d0f8","outline-variant":"#c4c6ce","primary-container":"#142b45","on-tertiary-fixed-variant":"#005232","secondary":"#006688","on-background":"#191c1e","on-surface-variant":"#43474d","on-tertiary":"#ffffff","surface-variant":"#e0e3e5","on-secondary":"#ffffff","primary-fixed":"#d3e4ff","background":"#f8f9fb","on-primary-fixed":"#031c36","inverse-surface":"#2d3133","inverse-primary":"#b2c8e9","surface-container-lowest":"#ffffff","tertiary":"#001a0d","on-error":"#ffffff","on-tertiary-container":"#36a36f","surface-tint":"#4a607c","tertiary-container":"#00311c","on-surface":"#191c1e","surface-dim":"#d8dadc","on-primary-fixed-variant":"#334863","on-primary-container":"#7d93b2","tertiary-fixed":"#8ef8bc","surface-container-high":"#e6e8ea","surface":"#f8f9fb","surface-container-highest":"#e0e3e5"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"gutter-lg":"1.5rem","margin-md":"1.5rem","space-xl":"2rem","space-sm":"0.5rem","space-xs":"0.25rem","space-2xl":"3rem","margin-lg":"2rem","space-lg":"1.5rem","space-xxs":"0.125rem","space-md":"1rem",gutter:"1rem",margin:"1rem"},fontFamily:{"headline-lg":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"label-md":["Inter"],"body-sm":["Inter"],"headline-md":["Inter"],"headline-xl":["Inter"],"headline-sm":["Inter"],"data-mono-md":["JetBrains Mono"],"label-lg":["Inter"],"label-sm":["Inter"],"data-mono-sm":["JetBrains Mono"]},fontSize:{"headline-lg":["24px",{lineHeight:"32px",letterSpacing:"-0.015em",fontWeight:"600"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"headline-md":["20px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-xl":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-sm":["16px",{lineHeight:"24px",fontWeight:"600"}],"data-mono-md":["13px",{lineHeight:"18px",fontWeight:"500"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.04em",fontWeight:"700"}],"data-mono-sm":["11px",{lineHeight:"14px",fontWeight:"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-primary-container z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="h-16 px-space-md flex items-center gap-space-sm bg-primary"><img alt="Logo Oficial CLIC SEGURO" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBhPR6q5Sr0YswWxBeJ5Cw7en5_GKHWcsU72aSie2qb2QEq-vfoWIOzkfpvKe1uSQn-IxGaPDrxCbU6l_VcRYgPgIqc4rgqjPsL11Oh0x8qqyH6dxIs4YoogWcgdgeVB2zS_d1h6fUJo2X7pbQB09i6Gjf5Y_ILK1QTBcCIaAet6U3EJSOfnz7nj7C-XuqTUKBR_QzP2mumN3RuoqHU4asIJvfk6LpyCxPKmKyusUE3"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-primary tracking-wide leading-none uppercase">CLIC SEGURO</span><span class="font-label-sm text-label-sm text-on-primary-container tracking-wider uppercase mt-space-xxs">Red LoRa Emergencia</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs rounded bg-surface-container-highest/10 flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-primary-container uppercase">Consola Operativa</span><span class="font-data-mono-sm text-data-mono-sm text-secondary-fixed">ESP32-MESH v2.4</span></div></div><nav class="flex-1 px-space-sm space-y-space-xxs overflow-y-auto" data-active-classes="bg-secondary text-on-secondary font-label-lg shadow-sm"><a aria-current="page" class="flex items-center justify-between px-space-md py-space-sm rounded transition-colors bg-secondary text-on-secondary font-label-lg shadow-sm" data-path="dashboard-principal" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">space_dashboard</span><span>Dashboard Principal</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="monitoreo-de-nodos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">sensors</span><span>Monitoreo de Nodos</span></div><span class="font-data-mono-sm text-data-mono-sm text-secondary-fixed bg-surface-container-highest/20 px-space-xs py-space-xxs rounded">ESP32</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="mapa-de-cobertura" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">hub</span><span>Mapa de Cobertura</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="alertas-de-emergencia" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-error">emergency_home</span><span>Alertas de Emergencia</span></div><span class="px-space-xs py-space-xxs rounded-full bg-error text-on-error font-data-mono-sm text-data-mono-sm font-bold animate-pulse">3</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="gestion-de-incidentes" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">assignment_late</span><span>Gestión de Incidentes</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="historial-de-eventos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Historial de Eventos</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="usuarios-y-operadores" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">badge</span><span>Usuarios y Operadores</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="configuracion-del-sistema" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">tune</span><span>Configuración Sistema</span></div></a></nav></div><div class="p-space-md bg-primary space-y-space-sm"><div class="flex items-center justify-between px-space-sm py-space-xs rounded bg-surface-container-highest/10"><span class="font-label-sm text-label-sm text-on-primary-container">Canal LoRa</span><span class="font-data-mono-sm text-data-mono-sm text-tertiary-fixed font-semibold">CH_01 | 915.0</span></div><div class="flex items-center justify-between text-on-primary-container font-label-sm text-label-sm px-space-xs"><span>Mesh Hops Activos</span><span class="font-data-mono-sm text-data-mono-sm text-on-primary">14 Nodos</span></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><img alt="Logo Oficial CLIC SEGURO" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBhPR6q5Sr0YswWxBeJ5Cw7en5_GKHWcsU72aSie2qb2QEq-vfoWIOzkfpvKe1uSQn-IxGaPDrxCbU6l_VcRYgPgIqc4rgqjPsL11Oh0x8qqyH6dxIs4YoogWcgdgeVB2zS_d1h6fUJo2X7pbQB09i6Gjf5Y_ILK1QTBcCIaAet6U3EJSOfnz7nj7C-XuqTUKBR_QzP2mumN3RuoqHU4asIJvfk6LpyCxPKmKyusUE3"/><div class="flex items-center gap-space-sm px-space-sm py-space-xs rounded bg-surface-container-lowest shadow-[0_1px_4px_rgba(0,0,0,0.04)]"><span class="relative flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed-dim opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-tertiary-container"></span></span><span class="font-label-md text-label-md text-on-surface">Red LoRa Gateway Central: <span class="text-secondary font-semibold">Conectado</span></span><span class="font-data-mono-sm text-data-mono-sm px-space-xs py-space-xxs bg-secondary-fixed text-on-secondary-fixed rounded">915 MHz</span></div></div><div class="flex items-center gap-space-md"><button class="p-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors flex items-center gap-space-xxs" title="Selector de Alto Contraste" type="button"><span class="material-symbols-outlined text-[20px]">contrast</span><span class="font-label-sm text-label-sm hidden xl:inline">Alto Contraste</span></button><button class="relative p-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Notificaciones de Emergencia" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 h-2 w-2 rounded-full bg-error"></span></button><div class="h-6 w-px bg-outline-variant/30"></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Ing. Sofía Morales</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Operador de Guardia / Despacho 911</span></div></div><button class="p-space-xs rounded text-error hover:bg-error-container hover:text-on-error-container transition-colors flex items-center gap-space-xxs ml-space-xs" title="Cerrar Sesión Seguro" type="button"><span class="material-symbols-outlined text-[20px]">logout</span><span class="font-label-sm text-label-sm hidden xl:inline font-semibold">Salir</span></button></div></header><main class="flex-1 w-full pt-16 bg-surface px-space-lg py-space-lg"><div class="flex flex-col w-full space-y-space-lg">
+<!-- 1. WCAG Compliant Simulation Banner -->
+<aside aria-label="Aviso de Modo de Operación" class="w-full bg-secondary-fixed/50 rounded-lg p-space-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-secondary text-[22px] shrink-0" style="font-variation-settings: 'FILL' 1;">info</span>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-secondary-fixed uppercase tracking-wider block sm:inline font-bold">Modo Simulación Operativa Activa:</span>
+<span class="font-body-md text-body-md text-on-secondary-fixed-variant ml-0 sm:ml-space-xs truncate">Demostración técnica de red de botones de pánico LoRa/ESP32 en Parque Natural El Silencio</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0 self-end sm:self-center">
+<span class="font-data-mono-sm text-data-mono-sm bg-surface-container-lowest px-space-xs py-space-xxs rounded text-secondary font-semibold">FREC: 915.00 MHz</span>
+<span class="font-data-mono-sm text-data-mono-sm bg-surface-container-lowest px-space-xs py-space-xxs rounded text-on-surface-variant">BW: 125 kHz</span>
+</div>
+</aside>
+<!-- 2. Priority Section: Active Critical SOS Alert (Tactile Technical Level 3) -->
+<section aria-label="Alerta Crítica SOS en Curso" class="w-full bg-surface-container-lowest rounded-xl p-space-md lg:p-space-lg shadow-md relative overflow-hidden">
+<!-- Visual Indicator Bar -->
+<div class="absolute left-0 top-0 bottom-0 w-2 bg-error"></div>
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-lg pl-space-xs">
+<!-- Alert Meta & Core Details -->
+<div class="space-y-space-sm flex-1">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xxs bg-error text-on-error rounded font-label-md text-label-md uppercase tracking-wider animate-pulse">
+<span class="material-symbols-outlined text-[16px]">e911_emergency</span>
+            Emergencia SOS Activa
+          </span>
+<span class="font-data-mono-md text-data-mono-md text-error font-bold">#ALT-0001</span>
+<span class="inline-flex items-center gap-space-xxs text-on-surface-variant font-label-sm text-label-sm bg-surface-container px-space-xs py-space-xxs rounded">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+            Hace 4 minutos (10:35 AM)
+          </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<!-- Emitter Node Info -->
+<div class="bg-surface-container-low p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block">Nodo Emisor de Campo</span>
+<div class="flex items-center gap-space-xs mt-space-xxs">
+<span class="material-symbols-outlined text-secondary text-[20px]">radio_button_checked</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">CS-002</span>
+<span class="font-body-md text-body-md text-on-surface-variant truncate">(Sendero Los Robles - Km 4.2)</span>
+</div>
+<div class="flex items-center gap-space-md mt-space-xs font-data-mono-sm text-data-mono-sm text-on-surface-variant">
+<span>COORD: 04°38'12.4"N 74°03'21.9"W</span>
+<span class="text-error font-semibold">ESTADO: ALARMA DISPARADA</span>
+</div>
+</div>
+<!-- LoRa Mesh Routing Path -->
+<div class="bg-surface-container-low p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block">Ruta Multi-Salto LoRa Mesh</span>
+<div class="flex items-center gap-space-xs mt-space-xxs overflow-x-auto text-on-surface">
+<span class="font-data-mono-sm text-data-mono-sm bg-error-container text-on-error-container px-space-xs py-space-xxs rounded font-bold">CS-002</span>
+<span class="material-symbols-outlined text-secondary text-[16px]">arrow_forward</span>
+<span class="font-data-mono-sm text-data-mono-sm bg-surface-container-high text-on-surface px-space-xs py-space-xxs rounded">CS-005 (Repetidor)</span>
+<span class="material-symbols-outlined text-secondary text-[16px]">arrow_forward</span>
+<span class="font-data-mono-sm text-data-mono-sm bg-primary-container text-on-primary-container px-space-xs py-space-xxs rounded font-bold">Gateway Central</span>
+</div>
+<div class="flex items-center justify-between mt-space-xs font-data-mono-sm text-data-mono-sm text-on-surface-variant">
+<span>SALTOS: 2 Hops</span>
+<span>RSSI ENTRADA: -76 dBm</span>
+<span>SNR: +9.2 dB</span>
+</div>
+</div>
+</div>
+</div>
+<!-- High-Priority Immediate Action Buttons -->
+<div class="flex flex-col sm:flex-row xl:flex-col gap-space-xs shrink-0 justify-center">
+<button class="inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm bg-error text-on-error rounded font-label-lg text-label-lg shadow-sm hover:opacity-95 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+          Atender Inmediatamente
+        </button>
+<button class="inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm bg-primary-container text-on-primary rounded font-label-lg text-label-lg shadow-sm hover:opacity-90 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[18px]">emergency_share</span>
+          Despachar Brigada Forestal
+        </button>
+<button class="inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm bg-surface-container-high text-on-surface rounded font-label-lg text-label-lg hover:bg-surface-container-highest transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">map</span>
+          Ver en Mapa de Cobertura
+        </button>
+</div>
+</div>
+</section>
+<!-- 3. Primary Statistical Telemetry Cards (KPIs) -->
+<section aria-label="Indicadores Clave del Sistema" class="w-full">
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-space-sm">
+<!-- Total Nodes -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Total de Nodos</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">hub</span>
+</div>
+<div>
+<span class="font-headline-xl text-headline-xl text-primary font-bold block">48</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-space-xxs">32 Emisores · 16 Repetidores</span>
+</div>
+<div class="mt-space-sm pt-space-xs bg-surface-container-low px-space-xs py-space-xxs rounded flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Topología</span>
+<span class="font-data-mono-sm text-data-mono-sm text-secondary font-semibold">Mesh ESP32</span>
+</div>
+</div>
+<!-- Active Nodes -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Nodos Activos</span>
+<span class="material-symbols-outlined text-[20px] text-tertiary-container">sensors</span>
+</div>
+<div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">42</span>
+<span class="font-label-md text-label-md text-on-surface-variant">/ 48</span>
+</div>
+<div class="mt-space-xxs">
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs bg-tertiary-fixed-dim/30 text-on-tertiary-container rounded font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+              92% de la red
+            </span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs bg-surface-container-low px-space-xs py-space-xxs rounded flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Heartbeat</span>
+<span class="font-data-mono-sm text-data-mono-sm text-tertiary-container font-semibold">&lt; 30s OK</span>
+</div>
+</div>
+<!-- Low Battery Nodes -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Batería Baja</span>
+<span class="material-symbols-outlined text-[20px] text-on-secondary-container">battery_alert</span>
+</div>
+<div>
+<span class="font-headline-xl text-headline-xl text-primary font-bold block">4</span>
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs bg-secondary-fixed/50 text-on-secondary-fixed-variant rounded font-label-sm text-label-sm font-semibold mt-space-xxs">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+            Nodos &lt; 20%
+          </span>
+</div>
+<div class="mt-space-sm pt-space-xs bg-surface-container-low px-space-xs py-space-xxs rounded flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Mantenimiento</span>
+<span class="font-data-mono-sm text-data-mono-sm text-secondary font-semibold">Ruta B asignada</span>
+</div>
+</div>
+<!-- Disconnected Nodes -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Sin Comunicación</span>
+<span class="material-symbols-outlined text-[20px] text-error">signal_disconnected</span>
+</div>
+<div>
+<span class="font-headline-xl text-headline-xl text-error font-bold block">2</span>
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs bg-error-container text-on-error-container rounded font-label-sm text-label-sm font-semibold mt-space-xxs">
+<span class="material-symbols-outlined text-[14px]">cancel</span>
+            Aislados &gt; 15 min
+          </span>
+</div>
+<div class="mt-space-sm pt-space-xs bg-surface-container-low px-space-xs py-space-xxs rounded flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">CS-014, CS-039</span>
+<span class="font-data-mono-sm text-data-mono-sm text-error font-semibold">Sin enlace</span>
+</div>
+</div>
+<!-- Active Incidents -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Alertas Activas</span>
+<span class="material-symbols-outlined text-[20px] text-error">campaign</span>
+</div>
+<div>
+<span class="font-headline-xl text-headline-xl text-error font-bold block">3</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-space-xxs">Incidentes en curso</span>
+</div>
+<div class="mt-space-sm pt-space-xs bg-surface-container-low px-space-xs py-space-xxs rounded flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Prioridad</span>
+<span class="font-data-mono-sm text-data-mono-sm text-error font-semibold">1 Crítica / 2 Med</span>
+</div>
+</div>
+<!-- Handled Today -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Atendidas Hoy</span>
+<span class="material-symbols-outlined text-[20px] text-tertiary-container">task_alt</span>
+</div>
+<div>
+<span class="font-headline-xl text-headline-xl text-primary font-bold block">12</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-space-xxs">Casos resueltos</span>
+</div>
+<div class="mt-space-sm pt-space-xs bg-surface-container-low px-space-xs py-space-xxs rounded flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">T. Respuesta Prom.</span>
+<span class="font-data-mono-sm text-data-mono-sm text-secondary font-semibold">3.8 min</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Telemetry Visualizations & Charts -->
+<section aria-label="Visualizaciones de Telemetría y Salud de Red" class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left: Alert Frequency Chart (7 Days with Weekend Spikes) -->
+<div class="lg:col-span-8 bg-surface-container-lowest p-space-md lg:p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs mb-space-md">
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block">Frecuencia de Alertas por Día y Hora</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Histórico de últimos 7 días con identificación de picos de visitantes en fin de semana</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-space-xxs font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-3 h-3 bg-secondary rounded-sm inline-block"></span>
+            Semana
+          </span>
+<span class="inline-flex items-center gap-space-xxs font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-3 h-3 bg-error rounded-sm inline-block"></span>
+            Pico Fin de Semana
+          </span>
+</div>
+</div>
+<!-- Vector Bar Visualization -->
+<div class="w-full h-56 flex flex-col justify-end pt-space-md">
+<div class="grid grid-cols-7 gap-space-sm items-end h-44 px-space-xs">
+<!-- Mon -->
+<div class="flex flex-col items-center gap-space-xs h-full justify-end group">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">2</span>
+<div class="w-full bg-secondary/80 hover:bg-secondary rounded-t transition-all" style="height: 18%;"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">LUN</span>
+</div>
+<!-- Tue -->
+<div class="flex flex-col items-center gap-space-xs h-full justify-end group">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">3</span>
+<div class="w-full bg-secondary/80 hover:bg-secondary rounded-t transition-all" style="height: 27%;"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">MAR</span>
+</div>
+<!-- Wed -->
+<div class="flex flex-col items-center gap-space-xs h-full justify-end group">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">1</span>
+<div class="w-full bg-secondary/80 hover:bg-secondary rounded-t transition-all" style="height: 10%;"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">MIÉ</span>
+</div>
+<!-- Thu -->
+<div class="flex flex-col items-center gap-space-xs h-full justify-end group">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">4</span>
+<div class="w-full bg-secondary/80 hover:bg-secondary rounded-t transition-all" style="height: 36%;"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">JUE</span>
+</div>
+<!-- Fri -->
+<div class="flex flex-col items-center gap-space-xs h-full justify-end group">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">6</span>
+<div class="w-full bg-secondary/80 hover:bg-secondary rounded-t transition-all" style="height: 52%;"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">VIE</span>
+</div>
+<!-- Sat (Weekend Spike) -->
+<div class="flex flex-col items-center gap-space-xs h-full justify-end group">
+<span class="font-data-mono-sm text-data-mono-sm text-error font-bold">14</span>
+<div class="w-full bg-error hover:opacity-90 rounded-t transition-all" style="height: 100%;"></div>
+<span class="font-label-sm text-label-sm text-error font-bold">SÁB</span>
+</div>
+<!-- Sun (Weekend Spike) -->
+<div class="flex flex-col items-center gap-space-xs h-full justify-end group">
+<span class="font-data-mono-sm text-data-mono-sm text-error font-bold">11</span>
+<div class="w-full bg-error/90 hover:opacity-90 rounded-t transition-all" style="height: 80%;"></div>
+<span class="font-label-sm text-label-sm text-error font-bold">DOM</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-low px-space-md py-space-xs rounded flex flex-wrap items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm">Horario con mayor afluencia crítica: <strong class="text-on-surface">11:00 AM - 3:30 PM</strong></span>
+<span class="font-data-mono-sm text-data-mono-sm">Tasa de entrega de paquetes: <strong class="text-secondary font-bold">99.4%</strong></span>
+</div>
+</div>
+<!-- Right: Operational Status Donut Chart -->
+<div class="lg:col-span-4 bg-surface-container-lowest p-space-md lg:p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block">Distribución de Nodos</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Estado operativo sobre 48 nodos LoRa</span>
+</div>
+<!-- Donut Graphic Representation -->
+<div class="relative w-48 h-48 mx-auto my-space-md flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 36 36">
+<!-- Background track -->
+<circle class="stroke-surface-container" cx="18" cy="18" fill="none" r="14" stroke-width="4"></circle>
+<!-- Active Green (87.5%) = 87.5% of 87.96 ≈ 77.0 -->
+<circle class="stroke-tertiary-container" cx="18" cy="18" fill="none" r="14" stroke-dasharray="77 88" stroke-dashoffset="0" stroke-width="4"></circle>
+<!-- Warning Yellow (8.3%) = 8.3% of 87.96 ≈ 7.3 -->
+<circle class="stroke-secondary-container" cx="18" cy="18" fill="none" r="14" stroke-dasharray="7.3 88" stroke-dashoffset="-77" stroke-width="4"></circle>
+<!-- Danger Red (4.2%) = 4.2% of 87.96 ≈ 3.7 -->
+<circle class="stroke-error" cx="18" cy="18" fill="none" r="14" stroke-dasharray="3.7 88" stroke-dashoffset="-84.3" stroke-width="4"></circle>
+</svg>
+<div class="absolute flex flex-col items-center justify-center text-center">
+<span class="font-headline-lg text-headline-lg text-primary font-bold">48</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Nodos Total</span>
+</div>
+</div>
+<!-- Breakdown Legend -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between p-space-xs rounded bg-surface-container-low">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-tertiary-container shrink-0"></span>
+<span class="font-label-md text-label-md text-on-surface">Operativos / Normal</span>
+</div>
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">42 (87.5%)</span>
+</div>
+<div class="flex items-center justify-between p-space-xs rounded bg-surface-container-low">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-secondary-container shrink-0"></span>
+<span class="font-label-md text-label-md text-on-surface">Advertencia Batería</span>
+</div>
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">4 (8.3%)</span>
+</div>
+<div class="flex items-center justify-between p-space-xs rounded bg-surface-container-low">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-error shrink-0"></span>
+<span class="font-label-md text-label-md text-on-surface">Sin Conexión</span>
+</div>
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">2 (4.2%)</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Recent System Activity & LoRa Transmission Logs -->
+<section aria-label="Registro de Transmisiones LoRa Recientes" class="w-full bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="p-space-md flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm bg-surface-container-low">
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block">Actividad Reciente y Registro de Telemetría LoRa</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Flujo en tiempo real decodificado por el Gateway Central</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="inline-flex items-center gap-space-xxs px-space-sm py-space-xs bg-surface-container text-on-surface rounded font-label-md text-label-md hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">filter_alt</span>
+          Filtrar Tipo
+        </button>
+<button class="inline-flex items-center gap-space-xxs px-space-sm py-space-xs bg-secondary text-on-secondary rounded font-label-md text-label-md shadow-sm hover:opacity-90 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+          Pausar Flujo
+        </button>
+</div>
+</div>
+<!-- Data Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-primary-container text-on-primary">
+<tr>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase tracking-wider" scope="col">Hora</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase tracking-wider" scope="col">Dispositivo / ID</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase tracking-wider" scope="col">Tipo Paquete LoRa</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase tracking-wider" scope="col">RSSI / SNR</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase tracking-wider" scope="col">Estado</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase tracking-wider text-right" scope="col">Acción</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/40">
+<!-- Row 1: CS-002 SOS Emergency -->
+<tr class="bg-error-container/20 hover:bg-error-container/30 transition-colors">
+<td class="py-space-sm px-space-md">
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-bold">10:35:12</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Hace 4 min</span>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-error text-[18px]">emergency</span>
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-bold">CS-002</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate block">Sendero Los Robles Km 4.2</span>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs rounded bg-error text-on-error font-data-mono-sm text-data-mono-sm font-bold uppercase">
+                PÁNICO SOS
+              </span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant block mt-space-xxs">Payload: [0xFE, 0x01, 0x4A]</span>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">-76 dBm</span>
+<div class="flex gap-0.5 items-end h-3" title="Señal Fuerte">
+<span class="w-1 h-1 bg-tertiary-container rounded-xs"></span>
+<span class="w-1 h-2 bg-tertiary-container rounded-xs"></span>
+<span class="w-1 h-3 bg-tertiary-container rounded-xs"></span>
+<span class="w-1 h-3 bg-tertiary-container rounded-xs"></span>
+</div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant block">SNR: +9.2 dB</span>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs rounded-full bg-error text-on-error font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[12px]">priority_high</span>
+                Alarma Crítica
+              </span>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xxs bg-error text-on-error rounded font-label-sm text-label-sm font-semibold hover:opacity-90" type="button">
+                Gestionar
+              </button>
+</td>
+</tr>
+<!-- Row 2: CS-001 Heartbeat -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-sm px-space-md">
+<span class="font-data-mono-md text-data-mono-md text-on-surface">10:38:45</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Hace 30 seg</span>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">radio_button_checked</span>
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">CS-001</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate block">Mirador Alto del Viento</span>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs rounded bg-surface-container-high text-on-surface font-data-mono-sm text-data-mono-sm">
+                HEARTBEAT
+              </span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant block mt-space-xxs">Batt: 94% · Temp: 19°C</span>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">-98 dBm</span>
+<div class="flex gap-0.5 items-end h-3" title="Señal Moderada">
+<span class="w-1 h-1 bg-secondary rounded-xs"></span>
+<span class="w-1 h-2 bg-secondary rounded-xs"></span>
+<span class="w-1 h-3 bg-secondary rounded-xs"></span>
+<span class="w-1 h-3 bg-surface-variant rounded-xs"></span>
+</div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant block">SNR: +4.8 dB</span>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs rounded-full bg-tertiary-fixed-dim/30 text-on-tertiary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[12px]">check</span>
+                Operativo
+              </span>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xxs bg-surface-container text-on-surface rounded font-label-sm text-label-sm hover:bg-surface-container-high" type="button">
+                Detalles
+              </button>
+</td>
+</tr>
+<!-- Row 3: CS-003 Low Battery Report -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-sm px-space-md">
+<span class="font-data-mono-md text-data-mono-md text-on-surface">10:32:00</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Hace 7 min</span>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary-container text-[18px]">battery_alert</span>
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">CS-003</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate block">Puente Río Claro</span>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs rounded bg-secondary-fixed text-on-secondary-fixed font-data-mono-sm text-data-mono-sm">
+                REPORTE TELEMETRÍA
+              </span>
+<span class="font-data-mono-sm text-data-mono-sm text-error font-semibold block mt-space-xxs">Batería: 18% (3.42V)</span>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">-104 dBm</span>
+<div class="flex gap-0.5 items-end h-3" title="Señal Débil">
+<span class="w-1 h-1 bg-secondary rounded-xs"></span>
+<span class="w-1 h-2 bg-secondary rounded-xs"></span>
+<span class="w-1 h-3 bg-surface-variant rounded-xs"></span>
+<span class="w-1 h-3 bg-surface-variant rounded-xs"></span>
+</div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant block">SNR: -1.5 dB</span>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs rounded-full bg-secondary-fixed/50 text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[12px]">warning</span>
+                Batería Baja
+              </span>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xxs bg-surface-container text-on-surface rounded font-label-sm text-label-sm hover:bg-surface-container-high" type="button">
+                Detalles
+              </button>
+</td>
+</tr>
+<!-- Row 4: CS-005 Mesh Node Telemetry -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-sm px-space-md">
+<span class="font-data-mono-md text-data-mono-md text-on-surface">10:31:18</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Hace 8 min</span>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">repeat</span>
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">CS-005</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate block">Repetidor Cerro Las Águilas</span>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs rounded bg-surface-container-high text-on-surface font-data-mono-sm text-data-mono-sm">
+                MESH_ROUTING_ACK
+              </span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant block mt-space-xxs">Tráfico reenviado: 14 pkts</span>
+</td>
+<td class="py-space-sm px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">-82 dBm</span>
+<div class="flex gap-0.5 items-end h-3" title="Señal Fuerte">
+<span class="w-1 h-1 bg-tertiary-container rounded-xs"></span>
+<span class="w-1 h-2 bg-tertiary-container rounded-xs"></span>
+<span class="w-1 h-3 bg-tertiary-container rounded-xs"></span>
+<span class="w-1 h-3 bg-surface-variant rounded-xs"></span>
+</div>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant block">SNR: +7.4 dB</span>
+</td>
+<td class="py-space-sm px-space-md">
+<span class="inline-flex items-center gap-space-xxs px-space-xs py-space-xxs rounded-full bg-tertiary-fixed-dim/30 text-on-tertiary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[12px]">check</span>
+                Repetidor OK
+              </span>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<button class="px-space-sm py-space-xxs bg-surface-container text-on-surface rounded font-label-sm text-label-sm hover:bg-surface-container-high" type="button">
+                Detalles
+              </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer with Summary -->
+<div class="p-space-sm bg-surface-container-low flex flex-col sm:flex-row items-center justify-between text-on-surface-variant gap-space-xs">
+<span class="font-data-mono-sm text-data-mono-sm">Mostrando 4 de 1,284 paquetes LoRa decodificados en la sesión</span>
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm">
+<span>Gateway Central MAC: <strong class="font-data-mono-sm text-data-mono-sm text-on-surface">3C:71:BF:10:9A:80</strong></span>
+</div>
+</div>
+</section>
+<!-- 6. Operational Shortcuts for Dispatcher (High-Contrast Tactile Controls) -->
+<section aria-label="Accesos Directos de Despacho y Operación" class="w-full bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block">Accesos Rápidos del Operador de Guardia</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Herramientas de diagnóstico de red y contingencia inmediata</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Ping Network -->
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-sm bg-secondary text-on-secondary rounded font-label-lg text-label-lg shadow-sm hover:opacity-90 active:bg-primary-container transition-all" id="btn-ping" type="button">
+<span class="material-symbols-outlined text-[18px]">network_ping</span>
+<span>Realizar Ping de Red</span>
+</button>
+<!-- Export Log -->
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-sm bg-surface-container text-on-surface rounded font-label-lg text-label-lg hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>Exportar Bitácora del Turno</span>
+</button>
+<!-- Protocols Guide -->
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-sm bg-surface-container text-on-surface rounded font-label-lg text-label-lg hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+<span>Guía de Protocolos de Evacuación</span>
+</button>
+</div>
+</div>
+<!-- Live Status Feedback for Ping Action -->
+<div class="hidden mt-space-sm p-space-sm bg-tertiary-fixed-dim/20 rounded flex items-center justify-between font-data-mono-sm text-data-mono-sm text-on-tertiary-container" id="ping-feedback">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span>
+<span>BROADCAST PING ENVIADO: Escaneando 48 nodos en frecuencia 915.00 MHz...</span>
+</div>
+<span class="font-bold">46/48 RESPONDEN (95.8%)</span>
+</div>
+</section>
+</div>
+<script>
+  // Simple interactive micro-behavior for the Ping button
+  document.getElementById('btn-ping')?.addEventListener('click', function() {
+    const feedback = document.getElementById('ping-feedback');
+    if (feedback) {
+      feedback.classList.remove('hidden');
+      setTimeout(() => {
+        feedback.innerHTML = `
+          <div class="flex items-center gap-space-xs text-on-surface">
+            <span class="material-symbols-outlined text-[18px] text-tertiary-container">check_circle</span>
+            <span>DIAGNÓSTICO COMPLETO: Malla operativa normal. Latencia promedio: 82ms.</span>
+          </div>
+          <span class="font-bold text-secondary">RUTAS MESH REFRESCADAS</span>
+        `;
+      }, 1600);
+    }
+  });
+</script></main></div></body></html>
