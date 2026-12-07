@@ -1,6 +1,0 @@
-{
-  "name": "Clic Seguro – Plan de Evaluación de 7 Pasos",
-  "description": "Presentación interactiva del Plan de Evaluación de 7 Pasos para el sistema tecnológico de red LoRa Clic Seguro (Web, CRM y ERP) desde la Interacción Humano-Computadora.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
