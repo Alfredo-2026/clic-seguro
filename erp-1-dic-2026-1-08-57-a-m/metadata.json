@@ -1,6 +1,0 @@
-{
-  "name": "Clic Seguro ERP Suite",
-  "description": "Sistema de Integración Administrativa ERP, CRM y SCM para redes de emergencia y telemetría LoRaWAN.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
