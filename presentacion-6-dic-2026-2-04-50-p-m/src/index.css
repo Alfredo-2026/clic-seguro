@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #10243A;
+  --color-navy-deep: #0B1A2B;
+  --color-navy-soft: #1A3452;
+
+  --color-tech: #1769AA;
+  --color-tech-light: #E8F2FA;
+
+  --color-cyan: #22B8CF;
+  --color-cyan-light: #E6F8FB;
+
+  --color-success: #20A477;
+  --color-success-light: #E6F6F0;
+
+  --color-warning: #F2A541;
+  --color-warning-light: #FEF5E7;
+
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F2F5F8;
+
+  --color-ink: #10243A;
+  --color-ink-muted: #4A5D73;
+  --color-ink-subtle: #64748B;
+
+  --color-line: #DCE4ED;
+
+  --font-headline: "Alata", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-navy-deep);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(34, 184, 207, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 184, 207, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-light-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 36, 58, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 36, 58, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@keyframes slideEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-enter {
+  animation: slideEnter 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide-enter {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
