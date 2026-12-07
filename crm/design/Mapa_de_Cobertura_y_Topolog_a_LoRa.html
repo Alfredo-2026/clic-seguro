@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary-fixed-dim":"#71dba1","on-secondary-fixed":"#001e2c","error-container":"#ffdad6","surface-bright":"#f8f9fb","primary":"#00162e","on-tertiary-fixed":"#002111","inverse-on-surface":"#eff1f3","outline":"#74777e","on-secondary-fixed-variant":"#004d68","on-secondary-container":"#005d7d","secondary-container":"#8ad5fe","surface-container-low":"#f2f4f6","secondary-fixed":"#c2e8ff","primary-fixed-dim":"#b2c8e9","on-error-container":"#93000a","error":"#ba1a1a","surface-container":"#eceef0","on-primary":"#ffffff","secondary-fixed-dim":"#84d0f8","outline-variant":"#c4c6ce","primary-container":"#142b45","on-tertiary-fixed-variant":"#005232","secondary":"#006688","on-background":"#191c1e","on-surface-variant":"#43474d","on-tertiary":"#ffffff","surface-variant":"#e0e3e5","on-secondary":"#ffffff","primary-fixed":"#d3e4ff","background":"#f8f9fb","on-primary-fixed":"#031c36","inverse-surface":"#2d3133","inverse-primary":"#b2c8e9","surface-container-lowest":"#ffffff","tertiary":"#001a0d","on-error":"#ffffff","on-tertiary-container":"#36a36f","surface-tint":"#4a607c","tertiary-container":"#00311c","on-surface":"#191c1e","surface-dim":"#d8dadc","on-primary-fixed-variant":"#334863","on-primary-container":"#7d93b2","tertiary-fixed":"#8ef8bc","surface-container-high":"#e6e8ea","surface":"#f8f9fb","surface-container-highest":"#e0e3e5"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"gutter-lg":"1.5rem","margin-md":"1.5rem","space-xl":"2rem","space-sm":"0.5rem","space-xs":"0.25rem","space-2xl":"3rem","margin-lg":"2rem","space-lg":"1.5rem","space-xxs":"0.125rem","space-md":"1rem",gutter:"1rem",margin:"1rem"},fontFamily:{"headline-lg":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"label-md":["Inter"],"body-sm":["Inter"],"headline-md":["Inter"],"headline-xl":["Inter"],"headline-sm":["Inter"],"data-mono-md":["JetBrains Mono"],"label-lg":["Inter"],"label-sm":["Inter"],"data-mono-sm":["JetBrains Mono"]},fontSize:{"headline-lg":["24px",{lineHeight:"32px",letterSpacing:"-0.015em",fontWeight:"600"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"headline-md":["20px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-xl":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-sm":["16px",{lineHeight:"24px",fontWeight:"600"}],"data-mono-md":["13px",{lineHeight:"18px",fontWeight:"500"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.04em",fontWeight:"700"}],"data-mono-sm":["11px",{lineHeight:"14px",fontWeight:"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-primary-container z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="h-16 px-space-md flex items-center gap-space-sm bg-primary"><img alt="Logo Oficial CLIC SEGURO" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBhPR6q5Sr0YswWxBeJ5Cw7en5_GKHWcsU72aSie2qb2QEq-vfoWIOzkfpvKe1uSQn-IxGaPDrxCbU6l_VcRYgPgIqc4rgqjPsL11Oh0x8qqyH6dxIs4YoogWcgdgeVB2zS_d1h6fUJo2X7pbQB09i6Gjf5Y_ILK1QTBcCIaAet6U3EJSOfnz7nj7C-XuqTUKBR_QzP2mumN3RuoqHU4asIJvfk6LpyCxPKmKyusUE3"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-primary tracking-wide leading-none uppercase">CLIC SEGURO</span><span class="font-label-sm text-label-sm text-on-primary-container tracking-wider uppercase mt-space-xxs">Red LoRa Emergencia</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs rounded bg-surface-container-highest/10 flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-primary-container uppercase">Consola Operativa</span><span class="font-data-mono-sm text-data-mono-sm text-secondary-fixed">ESP32-MESH v2.4</span></div></div><nav class="flex-1 px-space-sm space-y-space-xxs overflow-y-auto" data-active-classes="bg-secondary text-on-secondary font-label-lg shadow-sm"><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="dashboard-principal" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">space_dashboard</span><span>Dashboard Principal</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="monitoreo-de-nodos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">sensors</span><span>Monitoreo de Nodos</span></div><span class="font-data-mono-sm text-data-mono-sm text-secondary-fixed bg-surface-container-highest/20 px-space-xs py-space-xxs rounded">ESP32</span></a><a aria-current="page" class="flex items-center justify-between px-space-md py-space-sm rounded transition-colors bg-secondary text-on-secondary font-label-lg shadow-sm" data-path="mapa-de-cobertura" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">hub</span><span>Mapa de Cobertura</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="alertas-de-emergencia" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-error">emergency_home</span><span>Alertas de Emergencia</span></div><span class="px-space-xs py-space-xxs rounded-full bg-error text-on-error font-data-mono-sm text-data-mono-sm font-bold animate-pulse">3</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="gestion-de-incidentes" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">assignment_late</span><span>Gestión de Incidentes</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="historial-de-eventos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Historial de Eventos</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="usuarios-y-operadores" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">badge</span><span>Usuarios y Operadores</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded text-on-primary-container hover:bg-surface-container-highest/20 hover:text-on-primary transition-colors font-label-lg text-label-lg" data-path="configuracion-del-sistema" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">tune</span><span>Configuración Sistema</span></div></a></nav></div><div class="p-space-md bg-primary space-y-space-sm"><div class="flex items-center justify-between px-space-sm py-space-xs rounded bg-surface-container-highest/10"><span class="font-label-sm text-label-sm text-on-primary-container">Canal LoRa</span><span class="font-data-mono-sm text-data-mono-sm text-tertiary-fixed font-semibold">CH_01 | 915.0</span></div><div class="flex items-center justify-between text-on-primary-container font-label-sm text-label-sm px-space-xs"><span>Mesh Hops Activos</span><span class="font-data-mono-sm text-data-mono-sm text-on-primary">14 Nodos</span></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><img alt="Logo Oficial CLIC SEGURO" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBhPR6q5Sr0YswWxBeJ5Cw7en5_GKHWcsU72aSie2qb2QEq-vfoWIOzkfpvKe1uSQn-IxGaPDrxCbU6l_VcRYgPgIqc4rgqjPsL11Oh0x8qqyH6dxIs4YoogWcgdgeVB2zS_d1h6fUJo2X7pbQB09i6Gjf5Y_ILK1QTBcCIaAet6U3EJSOfnz7nj7C-XuqTUKBR_QzP2mumN3RuoqHU4asIJvfk6LpyCxPKmKyusUE3"/><div class="flex items-center gap-space-sm px-space-sm py-space-xs rounded bg-surface-container-lowest shadow-[0_1px_4px_rgba(0,0,0,0.04)]"><span class="relative flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed-dim opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-tertiary-container"></span></span><span class="font-label-md text-label-md text-on-surface">Red LoRa Gateway Central: <span class="text-secondary font-semibold">Conectado</span></span><span class="font-data-mono-sm text-data-mono-sm px-space-xs py-space-xxs bg-secondary-fixed text-on-secondary-fixed rounded">915 MHz</span></div></div><div class="flex items-center gap-space-md"><button class="p-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors flex items-center gap-space-xxs" title="Selector de Alto Contraste" type="button"><span class="material-symbols-outlined text-[20px]">contrast</span><span class="font-label-sm text-label-sm hidden xl:inline">Alto Contraste</span></button><button class="relative p-space-xs rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Notificaciones de Emergencia" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 h-2 w-2 rounded-full bg-error"></span></button><div class="h-6 w-px bg-outline-variant/30"></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Ing. Sofía Morales</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Operador de Guardia / Despacho 911</span></div></div><button class="p-space-xs rounded text-error hover:bg-error-container hover:text-on-error-container transition-colors flex items-center gap-space-xxs ml-space-xs" title="Cerrar Sesión Seguro" type="button"><span class="material-symbols-outlined text-[20px]">logout</span><span class="font-label-sm text-label-sm hidden xl:inline font-semibold">Salir</span></button></div></header><main class="flex-1 w-full pt-16 bg-surface px-space-lg py-space-lg"><div class="flex flex-col w-full gap-space-md">
+<!-- Sub-header Operativo & Resumen de Escenario -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="p-space-xs rounded bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px] animate-pulse">radar</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-primary">Mapa Táctico de Cobertura y Topología LoRa MESH</span>
+<span class="px-space-xs py-space-xxs rounded bg-error text-on-error font-data-mono-sm text-data-mono-sm uppercase tracking-wider font-bold">ALERTA ACTIVA</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sector: Parque Nacional Bosques del Sur | Gateway Central Torre Alfa (CH_01 @ 915 MHz)</span>
+</div>
+</div>
+<!-- Metadatos de Red Rápida -->
+<div class="flex items-center gap-space-md flex-wrap">
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container rounded">
+<span class="material-symbols-outlined text-secondary text-[18px]">alt_route</span>
+<span class="font-body-sm text-body-sm text-on-surface">Ruta Activa:</span>
+<span class="font-data-mono-sm text-data-mono-sm text-secondary font-semibold">CS-002 → CS-005 → CS-001 → GW-01</span>
+</div>
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container rounded">
+<span class="material-symbols-outlined text-tertiary-container text-[18px]">timer</span>
+<span class="font-body-sm text-body-sm text-on-surface">Latencia Malla:</span>
+<span class="font-data-mono-sm text-data-mono-sm text-primary font-semibold">324 ms (3 Saltos)</span>
+</div>
+<button class="px-space-sm py-space-xs bg-secondary text-on-secondary font-label-md text-label-md rounded flex items-center gap-space-xxs hover:bg-primary-container transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+<span>Re-escanear Malla</span>
+</button>
+</div>
+</div>
+<!-- 1. Barra de Control Superior del Mapa -->
+<div class="flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-space-sm bg-surface-container-lowest p-space-sm rounded-xl shadow-sm">
+<!-- Buscador -->
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-space-xs rounded flex-1 max-w-xl">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<input class="bg-transparent border-none text-on-surface placeholder:text-on-surface-variant font-body-sm text-body-sm focus:outline-none w-full" placeholder="Buscar nodo, repetidor o referencia geográfica (ej. CS-002, Mirador, Cascada)..." type="text" value="CS-002 - Sendero Los Robles"/>
+<button class="text-on-surface-variant hover:text-on-surface p-space-xxs" title="Limpiar búsqueda">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Filtros de Estado con doble codificación (Icono + Texto) -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-space-xxs xl:pb-0">
+<button class="px-space-sm py-space-xs rounded bg-primary text-on-primary font-label-sm text-label-sm flex items-center gap-space-xs transition-colors shrink-0" type="button">
+<span class="material-symbols-outlined text-[16px]">device_hub</span>
+<span>Todos</span>
+<span class="font-data-mono-sm text-data-mono-sm bg-white/20 px-1 rounded">48</span>
+</button>
+<button class="px-space-sm py-space-xs rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm flex items-center gap-space-xs transition-colors shrink-0" type="button">
+<span class="material-symbols-outlined text-tertiary-container text-[16px]">check_circle</span>
+<span>Activos</span>
+<span class="font-data-mono-sm text-data-mono-sm bg-surface-container-highest px-1 rounded">42</span>
+</button>
+<button class="px-space-sm py-space-xs rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm flex items-center gap-space-xs transition-colors shrink-0" type="button">
+<span class="material-symbols-outlined text-[#7a5200] text-[16px]">battery_alert</span>
+<span>Batería Baja</span>
+<span class="font-data-mono-sm text-data-mono-sm bg-[#f2b84b]/30 text-[#7a5200] px-1 rounded font-bold">4</span>
+</button>
+<button class="px-space-sm py-space-xs rounded bg-error-container text-error font-label-sm text-label-sm flex items-center gap-space-xs transition-colors shrink-0 font-bold animate-pulse" type="button">
+<span class="material-symbols-outlined text-[16px]">emergency</span>
+<span>Críticos / Alerta</span>
+<span class="font-data-mono-sm text-data-mono-sm bg-error text-on-error px-1 rounded font-bold">2</span>
+</button>
+</div>
+<!-- Conmutadores de Capas de Mapa -->
+<div class="flex items-center gap-space-xs bg-surface-container-low p-space-xxs rounded shrink-0">
+<button class="px-space-xs py-space-xxs rounded bg-surface-container-lowest shadow-sm text-primary font-label-sm text-label-sm flex items-center gap-space-xxs" id="btn-layer-topo" type="button">
+<span class="material-symbols-outlined text-[16px]">terrain</span>
+<span>Topográfico</span>
+</button>
+<button class="px-space-xs py-space-xxs rounded text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm flex items-center gap-space-xxs" id="btn-layer-sat" type="button">
+<span class="material-symbols-outlined text-[16px]">satellite_alt</span>
+<span>Satelital</span>
+</button>
+<div class="h-4 w-px bg-outline-variant"></div>
+<label class="flex items-center gap-space-xxs px-space-xs cursor-pointer select-none">
+<input checked="" class="accent-secondary w-3.5 h-3.5 cursor-pointer" type="checkbox"/>
+<span class="font-label-sm text-label-sm text-on-surface">Radio LoRa (15 km)</span>
+</label>
+<label class="flex items-center gap-space-xxs px-space-xs cursor-pointer select-none">
+<input checked="" class="accent-secondary w-3.5 h-3.5 cursor-pointer" type="checkbox"/>
+<span class="font-label-sm text-label-sm text-on-surface">Ruta Mesh</span>
+</label>
+</div>
+</div>
+<!-- 2. Área Central: Mapa Táctico Interactivo & Paneles Integrados -->
+<div class="relative w-full h-[700px] bg-[#1a2936] rounded-xl overflow-hidden shadow-lg flex select-none">
+<!-- Lienzo SVG Interactivo del Mapa Topográfico LoRa -->
+<div class="absolute inset-0 w-full h-full cursor-grab active:cursor-grabbing" id="map-canvas">
+<svg class="w-full h-full" preserveaspectratio="xMidYMid slice" viewbox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<!-- Patrón de Cuadrícula Táctica -->
+<pattern height="70" id="tactical-grid" patternunits="userSpaceOnUse" width="70">
+<path d="M 70 0 L 0 0 0 70" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"></path>
+<circle cx="70" cy="70" fill="rgba(255,255,255,0.15)" r="1"></circle>
+</pattern>
+<!-- Degradado de cobertura LoRa Gateway -->
+<radialgradient cx="50%" cy="50%" id="gw-coverage" r="50%">
+<stop offset="0%" stop-color="#006688" stop-opacity="0.32"></stop>
+<stop offset="60%" stop-color="#006688" stop-opacity="0.12"></stop>
+<stop offset="100%" stop-color="#006688" stop-opacity="0.0"></stop>
+</radialgradient>
+<!-- Degradado de Radio Nodo Emisor CS-002 -->
+<radialgradient cx="50%" cy="50%" id="sos-pulse-radial" r="50%">
+<stop offset="0%" stop-color="#ba1a1a" stop-opacity="0.55"></stop>
+<stop offset="50%" stop-color="#ba1a1a" stop-opacity="0.18"></stop>
+<stop offset="100%" stop-color="#ba1a1a" stop-opacity="0.0"></stop>
+</radialgradient>
+</defs>
+<!-- Fondo Base Terrestre / Bosques del Sur -->
+<rect fill="#13212c" height="800" width="1400"></rect>
+<!-- Relieve y Curvas de Nivel Topográficas -->
+<g fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1.2">
+<!-- Zona Montañosa Norte -->
+<path d="M -50 180 C 150 120, 320 220, 520 140 C 720 60, 950 120, 1150 70 C 1300 40, 1450 110, 1500 130"></path>
+<path d="M -50 240 C 180 180, 350 270, 580 200 C 800 130, 1020 180, 1220 120 C 1350 90, 1450 170, 1500 180"></path>
+<path d="M -50 320 C 220 260, 390 340, 640 280 C 860 210, 1090 260, 1290 200 C 1390 180, 1450 230, 1500 240"></path>
+<!-- Valle Central y Cañones -->
+<path d="M -50 420 C 160 390, 420 480, 700 410 C 940 350, 1180 430, 1450 360" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"></path>
+<path d="M -50 510 C 210 470, 480 570, 770 490 C 1020 420, 1240 510, 1450 450"></path>
+<path d="M -50 620 C 180 580, 450 670, 740 600 C 990 530, 1220 620, 1450 560"></path>
+<path d="M -50 730 C 250 690, 520 780, 810 710 C 1060 640, 1310 720, 1450 680"></path>
+</g>
+<!-- Cuadrícula UTM / Táctica -->
+<rect fill="url(#tactical-grid)" height="800" width="1400"></rect>
+<!-- Ríos y Drenajes Naturales (Sendero Los Robles / Río Claro) -->
+<path d="M 120 780 C 280 690, 420 540, 560 480 C 720 420, 890 490, 1050 380 C 1180 300, 1320 220, 1420 180" fill="none" stroke="#247BA0" stroke-dasharray="8 3" stroke-opacity="0.35" stroke-width="3"></path>
+<text fill="#8ad5fe" fill-opacity="0.4" font-family="JetBrains Mono" font-size="11" letter-spacing="2" x="320" y="620">CAÑÓN DEL RÍO CLARO</text>
+<text fill="#8ad5fe" fill-opacity="0.4" font-family="JetBrains Mono" font-size="11" letter-spacing="2" x="760" y="240">CERRO ALTO - COTA 3,120 M</text>
+<text fill="#ffdad6" fill-opacity="0.5" font-family="JetBrains Mono" font-size="11" letter-spacing="2" x="180" y="340">SENDERO LOS ROBLES (SECTOR CRÍTICO)</text>
+<!-- Cobertura Radial Teórica del Gateway (15 km) -->
+<circle cx="940" cy="460" fill="url(#gw-coverage)" r="380" stroke="#006688" stroke-dasharray="6 4" stroke-opacity="0.6" stroke-width="1.5"></circle>
+<circle cx="940" cy="460" fill="none" r="220" stroke="#006688" stroke-dasharray="4 4" stroke-opacity="0.4" stroke-width="1"></circle>
+<text fill="#84d0f8" font-family="JetBrains Mono" font-size="11" x="1170" y="220">Radio Cobertura GW 15km</text>
+<!-- RUTA DE TRANSMISIÓN MESH ANIMADA (CS-002 -> CS-005 -> CS-001 -> GATEWAY) -->
+<!-- Resplandor subyacente de la ruta -->
+<polyline fill="none" points="290,410 590,260 780,360 940,460" stroke="#ffdad6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.2" stroke-width="8"></polyline>
+<!-- Línea vectorial de transmisión principal (Cian brillante) -->
+<polyline fill="none" points="290,410 590,260 780,360 940,460" stroke="#8ad5fe" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></polyline>
+<!-- Animación de flujo de paquetes SOS (Guiones en movimiento) -->
+<polyline fill="none" points="290,410 590,260 780,360 940,460" stroke="#ba1a1a" stroke-dasharray="10 14" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<animate attributename="stroke-dashoffset" dur="1.2s" from="48" repeatcount="indefinite" to="0"></animate>
+</polyline>
+<!-- ETIQUETAS DE METRICA DE SALTO DE RED (Hop Data Badges) -->
+<!-- Salto 1: CS-002 a CS-005 -->
+<g transform="translate(420, 310)">
+<rect fill="#00162e" height="24" rx="4" stroke="rgba(255,255,255,0.2)" stroke-width="1" width="90" x="-45" y="-12"></rect>
+<text fill="#ffffff" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="4">-78 dBm | 120ms</text>
+</g>
+<!-- Salto 2: CS-005 a CS-001 -->
+<g transform="translate(680, 295)">
+<rect fill="#00162e" height="24" rx="4" stroke="rgba(255,255,255,0.2)" stroke-width="1" width="90" x="-45" y="-12"></rect>
+<text fill="#ffffff" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="4">-84 dBm | 98ms</text>
+</g>
+<!-- Salto 3: CS-001 a GW-01 -->
+<g transform="translate(870, 395)">
+<rect fill="#00162e" height="24" rx="4" stroke="rgba(255,255,255,0.2)" stroke-width="1" width="90" x="-45" y="-12"></rect>
+<text fill="#ffffff" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="4">-69 dBm | 106ms</text>
+</g>
+<!-- OTROS ENLACES MESH SECUNDARIOS (EN REPOSO / VERDE TENUE) -->
+<line stroke="#71dba1" stroke-dasharray="3 3" stroke-opacity="0.4" stroke-width="1.2" x1="590" x2="480" y1="260" y2="150"></line>
+<line stroke="#71dba1" stroke-dasharray="3 3" stroke-opacity="0.4" stroke-width="1.2" x1="780" x2="880" y1="360" y2="230"></line>
+<line stroke="#71dba1" stroke-dasharray="3 3" stroke-opacity="0.4" stroke-width="1.2" x1="940" x2="1140" y1="460" y2="490"></line>
+<line stroke="#71dba1" stroke-dasharray="3 3" stroke-opacity="0.4" stroke-width="1.2" x1="940" x2="980" y1="460" y2="650"></line>
+<line stroke="#f2b84b" stroke-dasharray="4 2" stroke-opacity="0.5" stroke-width="1.2" x1="780" x2="680" y1="360" y2="580"></line>
+<!-- NODOS SECUNDARIOS OPERATIVOS (VERDES) -->
+<!-- Nodo CS-009 (Norte) -->
+<g class="cursor-pointer hover:opacity-80" transform="translate(480, 150)">
+<circle cx="0" cy="0" fill="#00311c" r="14" stroke="#71dba1" stroke-width="1.5"></circle>
+<circle cx="0" cy="0" fill="#71dba1" r="4"></circle>
+<text fill="#71dba1" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="-18">CS-009</text>
+<text fill="#eceef0" font-family="Inter" font-size="9" text-anchor="middle" x="0" y="24">Mirador Norte (OK)</text>
+</g>
+<!-- Nodo CS-014 (Refugio Cima) -->
+<g class="cursor-pointer hover:opacity-80" transform="translate(880, 230)">
+<circle cx="0" cy="0" fill="#00311c" r="14" stroke="#71dba1" stroke-width="1.5"></circle>
+<circle cx="0" cy="0" fill="#71dba1" r="4"></circle>
+<text fill="#71dba1" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="-18">CS-014</text>
+<text fill="#eceef0" font-family="Inter" font-size="9" text-anchor="middle" x="0" y="24">Refugio Cima (OK)</text>
+</g>
+<!-- Nodo CS-018 (Guardaparque Este) -->
+<g class="cursor-pointer hover:opacity-80" transform="translate(1140, 490)">
+<circle cx="0" cy="0" fill="#00311c" r="14" stroke="#71dba1" stroke-width="1.5"></circle>
+<circle cx="0" cy="0" fill="#71dba1" r="4"></circle>
+<text fill="#71dba1" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="-18">CS-018</text>
+<text fill="#eceef0" font-family="Inter" font-size="9" text-anchor="middle" x="0" y="24">Puesto Este (OK)</text>
+</g>
+<!-- Nodo CS-022 (Campamento Sur) -->
+<g class="cursor-pointer hover:opacity-80" transform="translate(980, 650)">
+<circle cx="0" cy="0" fill="#00311c" r="14" stroke="#71dba1" stroke-width="1.5"></circle>
+<circle cx="0" cy="0" fill="#71dba1" r="4"></circle>
+<text fill="#71dba1" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="-18">CS-022</text>
+<text fill="#eceef0" font-family="Inter" font-size="9" text-anchor="middle" x="0" y="24">Campamento Sur</text>
+</g>
+<!-- NODO CON ADVERTENCIA: CS-003 (BATERÍA BAJA 18% - VALLE SECO) -->
+<g class="cursor-pointer hover:opacity-80" transform="translate(680, 580)">
+<circle cx="0" cy="0" fill="rgba(242, 184, 75, 0.15)" r="18"></circle>
+<circle cx="0" cy="0" fill="#2d2200" r="14" stroke="#f2b84b" stroke-width="2"></circle>
+<circle cx="0" cy="0" fill="#f2b84b" r="5"></circle>
+<text fill="#f2b84b" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="-20">CS-003 [18% BAT]</text>
+<text fill="#f2b84b" font-family="Inter" font-size="9" text-anchor="middle" x="0" y="25">Valle Seco (Precaución)</text>
+</g>
+<!-- NODOS DE LA RUTA MESH ACTIVA -->
+<!-- Salto Intermedio 1: CS-005 (Repetidor Cerro Alto) -->
+<g class="cursor-pointer" transform="translate(590, 260)">
+<circle cx="0" cy="0" fill="#142b45" r="18" stroke="#8ad5fe" stroke-width="2"></circle>
+<circle cx="0" cy="0" fill="#8ad5fe" r="6"></circle>
+<rect fill="#00162e" height="18" rx="3" stroke="#8ad5fe" stroke-width="0.8" width="70" x="-35" y="-36"></rect>
+<text fill="#8ad5fe" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="-23">CS-005 (REP)</text>
+<text fill="#ffffff" font-family="Inter" font-size="9" font-weight="500" text-anchor="middle" x="0" y="30">Repetidor Cerro Alto</text>
+</g>
+<!-- Salto Intermedio 2: CS-001 (Repetidor Mirador) -->
+<g class="cursor-pointer" transform="translate(780, 360)">
+<circle cx="0" cy="0" fill="#142b45" r="18" stroke="#8ad5fe" stroke-width="2"></circle>
+<circle cx="0" cy="0" fill="#8ad5fe" r="6"></circle>
+<rect fill="#00162e" height="18" rx="3" stroke="#8ad5fe" stroke-width="0.8" width="70" x="-35" y="-36"></rect>
+<text fill="#8ad5fe" font-family="JetBrains Mono" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="-23">CS-001 (REP)</text>
+<text fill="#ffffff" font-family="Inter" font-size="9" font-weight="500" text-anchor="middle" x="0" y="30">Repetidor El Mirador</text>
+</g>
+<!-- GATEWAY CENTRAL DE OPERACIONES (TORRE BASE) -->
+<g class="cursor-pointer" transform="translate(940, 460)">
+<!-- Anillos de señal Gateway -->
+<circle cx="0" cy="0" fill="none" r="44" stroke="#006688" stroke-opacity="0.4" stroke-width="1.5"></circle>
+<circle cx="0" cy="0" fill="none" r="30" stroke="#8ad5fe" stroke-opacity="0.7" stroke-width="2"></circle>
+<!-- Base Torre -->
+<rect fill="#00162e" height="40" rx="8" stroke="#8ad5fe" stroke-width="2.5" width="40" x="-20" y="-20"></rect>
+<!-- Icono Torre / Antena -->
+<path d="M 0 -12 L -8 10 L 8 10 Z" fill="none" stroke="#8ad5fe" stroke-width="2"></path>
+<circle cx="0" cy="-12" fill="#ffffff" r="3"></circle>
+<!-- Badge Identificador Base -->
+<g transform="translate(0, 36)">
+<rect fill="#00162e" height="34" rx="4" stroke="#8ad5fe" stroke-width="1" width="140" x="-70" y="0"></rect>
+<text fill="#ffffff" font-family="Inter" font-size="10" font-weight="bold" text-anchor="middle" x="0" y="14">GATEWAY CENTRAL GW-01</text>
+<text fill="#8ad5fe" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="0" y="27">Torre de Control Base | Fibra/Sat</text>
+</g>
+</g>
+<!-- NODO EMISOR EN EMERGENCIA CS-002 (ORIGEN DE ALERTA SOS) -->
+<g class="cursor-pointer" transform="translate(290, 410)">
+<!-- Ondas de Pulso SOS de Emergencia Animadas -->
+<circle cx="0" cy="0" fill="url(#sos-pulse-radial)" r="70">
+<animate attributename="r" dur="1.8s" from="20" repeatcount="indefinite" to="85"></animate>
+<animate attributename="opacity" dur="1.8s" from="0.9" repeatcount="indefinite" to="0.0"></animate>
+</circle>
+<circle cx="0" cy="0" fill="none" r="45" stroke="#ba1a1a" stroke-width="2">
+<animate attributename="r" dur="1.8s" from="15" repeatcount="indefinite" to="55"></animate>
+<animate attributename="opacity" dur="1.8s" from="1" repeatcount="indefinite" to="0"></animate>
+</circle>
+<!-- Pin Central de Emergencia -->
+<circle cx="0" cy="0" fill="#ba1a1a" r="22" stroke="#ffffff" stroke-width="3"></circle>
+<path d="M -6 -7 L 6 -7 L 3 3 L -3 3 Z M -2 6 L 2 6 L 2 9 L -2 9 Z" fill="#ffffff"></path>
+<!-- Etiqueta Flotante sobre el Pin -->
+<g transform="translate(0, -32)">
+<rect fill="#ba1a1a" height="24" rx="4" stroke="#ffffff" stroke-width="1.5" width="130" x="-65" y="-12"></rect>
+<text fill="#ffffff" font-family="Inter" font-size="11" font-weight="bold" text-anchor="middle" x="0" y="4">EMERGENCIA: CS-002</text>
+</g>
+<text fill="#ffffff" font-family="Inter" font-size="10" font-weight="600" paint-order="stroke" stroke="#00162e" stroke-width="2" text-anchor="middle" x="0" y="38">Sendero Los Robles</text>
+</g>
+<!-- Mini Rosa de los Vientos -->
+<g transform="translate(70, 720)">
+<circle cx="0" cy="0" fill="#00162e" r="24" stroke="rgba(255,255,255,0.2)" stroke-width="1"></circle>
+<path d="M 0 -18 L 4 0 L -4 0 Z" fill="#ba1a1a"></path>
+<path d="M 0 18 L 4 0 L -4 0 Z" fill="#74777e"></path>
+<path d="M 18 0 L 0 4 L 0 -4 Z" fill="#74777e"></path>
+<path d="M -18 0 L 0 4 L 0 -4 Z" fill="#74777e"></path>
+<text fill="#ffffff" font-family="Inter" font-size="9" font-weight="bold" text-anchor="middle" x="0" y="-7">N</text>
+</g>
+<!-- Escala Gráfica Táctica -->
+<g transform="translate(140, 730)">
+<rect fill="#ffffff" height="4" width="120" x="0" y="0"></rect>
+<rect fill="#006688" height="4" width="60" x="60" y="0"></rect>
+<text fill="#ffffff" font-family="JetBrains Mono" font-size="9" x="0" y="-5">0</text>
+<text fill="#ffffff" font-family="JetBrains Mono" font-size="9" x="60" y="-5">2.5 km</text>
+<text fill="#ffffff" font-family="JetBrains Mono" font-size="9" x="120" y="-5">5 km</text>
+</g>
+</svg>
+</div>
+<!-- Controles de Navegación del Lienzo (Zoom / Recentrar) -->
+<div class="absolute top-space-md left-space-md flex flex-col gap-space-xxs bg-surface-container-lowest/90 backdrop-blur-md p-space-xxs rounded-xl shadow-md z-10">
+<button class="w-8 h-8 rounded bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface transition-colors" title="Acercar" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+<button class="w-8 h-8 rounded bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface transition-colors" title="Alejar" type="button">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<div class="w-full h-px bg-outline-variant/30 my-0.5"></div>
+<button class="w-8 h-8 rounded bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface transition-colors" title="Centrar en Alerta SOS" type="button">
+<span class="material-symbols-outlined text-error text-[18px]">filter_center_focus</span>
+</button>
+<button class="w-8 h-8 rounded bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface transition-colors" title="Ver Malla Completa" type="button">
+<span class="material-symbols-outlined text-[18px]">crop_free</span>
+</button>
+</div>
+<!-- Banner Táctico de Transmisión LoRa Superior Flotante -->
+<div class="absolute top-space-md left-20 right-space-md xl:right-[430px] hidden md:flex items-center justify-between px-space-md py-space-xs bg-primary/90 backdrop-blur-md rounded-xl shadow-md z-10 text-on-primary">
+<div class="flex items-center gap-space-sm">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-error"></span>
+</span>
+<span class="font-label-md text-label-md">ENLACE ACTIVO DE TRANSMISIÓN DE SOCORRO</span>
+</div>
+<div class="flex items-center gap-space-md font-data-mono-sm text-data-mono-sm">
+<span class="text-secondary-fixed">PAQUETE ID: #SOS-915-0842</span>
+<span class="text-tertiary-fixed">SNR: +8.5 dB</span>
+<span class="text-on-primary-container">PERDIDAS: 0%</span>
+</div>
+</div>
+<!-- 3. Panel Lateral Flotante de Detalle del Nodo Seleccionado (Nodo CS-002) -->
+<div class="absolute top-space-md right-space-md bottom-space-md w-full max-w-[400px] bg-surface-container-lowest/95 backdrop-blur-xl rounded-xl shadow-2xl flex flex-col z-20 overflow-hidden border-2 border-error">
+<!-- Cabecera del Panel (Estado Crítico SOS) -->
+<div class="p-space-md bg-error text-on-error flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-white text-error flex items-center justify-center font-bold shadow-sm">
+<span class="material-symbols-outlined text-[22px] animate-pulse">sos</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm leading-tight">Nodo Emisor CS-002</span>
+<span class="font-label-sm text-label-sm text-white/90">Botón de Pánico 04 - Sendero Los Robles</span>
+</div>
+</div>
+<span class="px-space-xs py-space-xxs rounded bg-white/20 font-data-mono-sm text-data-mono-sm font-semibold uppercase">PÁNICO</span>
+</div>
+<!-- Contenido de Detalle y Telemetría -->
+<div class="p-space-md flex-1 overflow-y-auto space-y-space-md">
+<!-- Estado de Activación y Tiempo -->
+<div class="flex items-center justify-between p-space-sm rounded bg-error-container/40 text-on-error-container">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-error">alarm_on</span>
+<span class="font-label-md text-label-md font-bold">Activado hace: 6 min 12 seg</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-error font-semibold">14:28:44 UTC</span>
+</div>
+<!-- Coordenadas Geográficas y Altitud -->
+<div class="bg-surface-container p-space-sm rounded space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Geolocalización GPS</span>
+<span class="font-data-mono-sm text-data-mono-sm text-secondary font-bold">Fix 3D (8 Sats)</span>
+</div>
+<div class="font-data-mono-md text-data-mono-md text-primary font-semibold flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+<span>04°38'22.1"N, 74°05'11.8"W</span>
+</div>
+<div class="flex items-center justify-between pt-space-xxs text-on-surface-variant font-body-sm text-body-sm">
+<span>Altitud estimada: <strong class="text-on-surface">2,650 msnm</strong></span>
+<span>Precisión: <strong class="text-on-surface">± 2.4 m</strong></span>
+</div>
+</div>
+<!-- Matriz de Telemetría LoRa en Tiempo Real -->
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Telemetría de Enlace RF LoRa</span>
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="p-space-xs bg-surface-container rounded flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Frecuencia Base</span>
+<span class="font-data-mono-md text-data-mono-md text-primary font-bold">915.0 MHz</span>
+</div>
+<div class="p-space-xs bg-surface-container rounded flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Spreading Factor</span>
+<span class="font-data-mono-md text-data-mono-md text-primary font-bold">SF10 (BW 125k)</span>
+</div>
+<div class="p-space-xs bg-surface-container rounded flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Potencia Transmisión</span>
+<span class="font-data-mono-md text-data-mono-md text-primary font-bold">20 dBm (100mW)</span>
+</div>
+<div class="p-space-xs bg-surface-container rounded flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">RSSI Inmediato</span>
+<span class="font-data-mono-md text-data-mono-md text-error font-bold">-78 dBm</span>
+</div>
+</div>
+</div>
+<!-- Batería y Energía de Campo -->
+<div class="p-space-sm bg-surface-container rounded space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Batería Litio LiPo 3.7V</span>
+<div class="flex items-center gap-space-xxs text-tertiary-container font-data-mono-sm text-data-mono-sm font-bold">
+<span class="material-symbols-outlined text-[16px]">solar_power</span>
+<span>Panel OK (78%)</span>
+</div>
+</div>
+<!-- Barra de Batería -->
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary-container h-full rounded-full" style="width: 78%"></div>
+</div>
+<div class="flex justify-between font-data-mono-sm text-data-mono-sm text-on-surface-variant">
+<span>Voltaje: 4.02 V</span>
+<span>Consumo TX: 112 mA</span>
+</div>
+</div>
+<!-- Sensor Físico de Impacto / Botón de Presión -->
+<div class="p-space-sm rounded bg-surface-container-high flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">touch_app</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary font-semibold">Gatillo Mecánico Sellado IP67</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-tight">Activación sostenida &gt; 3 segundos confirmada por hardware. Sensor inercial: Sin caída previa.</span>
+</div>
+</div>
+<!-- Ruta de Saltos Reales en Texto -->
+<div class="p-space-sm rounded bg-surface-container space-y-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Secuencia de Relevos Mesh</span>
+<div class="space-y-space-xxs font-data-mono-sm text-data-mono-sm">
+<div class="flex items-center justify-between text-on-surface">
+<span class="flex items-center gap-1"><strong class="text-error">01.</strong> CS-002 [Origen]</span>
+<span class="text-outline">0 ms</span>
+</div>
+<div class="flex items-center justify-between text-on-surface">
+<span class="flex items-center gap-1"><strong>02.</strong> CS-005 [Repetidor C. Alto]</span>
+<span class="text-outline">+120 ms</span>
+</div>
+<div class="flex items-center justify-between text-on-surface">
+<span class="flex items-center gap-1"><strong>03.</strong> CS-001 [Repetidor Mirador]</span>
+<span class="text-outline">+98 ms</span>
+</div>
+<div class="flex items-center justify-between text-secondary font-bold">
+<span class="flex items-center gap-1"><strong>04.</strong> GW-Central [Base Alfa]</span>
+<span>Total: 324 ms</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Acciones Tácticas del Panel -->
+<div class="p-space-sm bg-surface-container-lowest shadow-[0_-4px_12px_rgba(0,0,0,0.05)] flex flex-col gap-space-xs">
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="px-space-xs py-space-sm rounded bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-space-xxs transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">center_focus_strong</span>
+<span>Centrar Vista</span>
+</button>
+<button class="px-space-xs py-space-sm rounded bg-secondary text-on-secondary hover:bg-primary-container font-label-md text-label-md flex items-center justify-center gap-space-xxs transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">mark_email_read</span>
+<span>Enviar ACK LoRa</span>
+</button>
+</div>
+<button class="w-full py-space-sm rounded bg-error text-on-error font-headline-sm text-headline-sm font-semibold flex items-center justify-center gap-space-xs hover:bg-[#93000a] transition-all shadow-md" type="button">
+<span class="material-symbols-outlined text-[20px]">local_police</span>
+<span>Despachar Patrulla Terrestre</span>
+</button>
+</div>
+</div>
+<!-- 4. Leyenda Flotante Accesible (Esquina Inferior Izquierda) -->
+<div class="absolute bottom-space-md left-space-md bg-primary/95 backdrop-blur-md text-on-primary p-space-sm rounded-xl shadow-xl z-10 max-w-sm hidden lg:block">
+<div class="flex items-center justify-between pb-space-xs mb-space-xs border-b border-white/10">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">map</span>
+<span class="font-label-md text-label-md font-bold uppercase tracking-wider text-secondary-fixed">Simbología Táctica</span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-white/50">MALLA LoRa</span>
+</div>
+<div class="grid grid-cols-2 gap-x-space-md gap-y-space-xs">
+<!-- Ítem 1: Gateway -->
+<div class="flex items-center gap-space-xs">
+<div class="w-5 h-5 rounded bg-primary-container text-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[13px]">cell_tower</span>
+</div>
+<span class="font-body-sm text-body-sm leading-tight text-white/90">Gateway Central</span>
+</div>
+<!-- Ítem 2: SOS Activo -->
+<div class="flex items-center gap-space-xs">
+<div class="w-5 h-5 rounded-full bg-error text-white flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[13px]">emergency</span>
+</div>
+<span class="font-body-sm text-body-sm leading-tight text-white/90">Nodo SOS Activo</span>
+</div>
+<!-- Ítem 3: Repetidor OK -->
+<div class="flex items-center gap-space-xs">
+<div class="w-5 h-5 rounded-full bg-tertiary-container text-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+</div>
+<span class="font-body-sm text-body-sm leading-tight text-white/90">Nodo Operativo</span>
+</div>
+<!-- Ítem 4: Batería Crítica -->
+<div class="flex items-center gap-space-xs">
+<div class="w-5 h-5 rounded-full bg-[#f2b84b]/20 text-[#f2b84b] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[13px]">battery_alert</span>
+</div>
+<span class="font-body-sm text-body-sm leading-tight text-white/90">Batería &lt; 20%</span>
+</div>
+<!-- Ítem 5: Vector de Transmisión -->
+<div class="flex items-center gap-space-xs col-span-2 pt-space-xxs">
+<div class="w-7 h-1.5 rounded-full bg-gradient-to-r from-error via-secondary-fixed to-tertiary-fixed shrink-0"></div>
+<span class="font-body-sm text-body-sm text-white/90 leading-tight">Vector Mesh de Salto Activo (120-300 ms)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pie de Control Táctico de Terreno: Últimos Eventos de Señal LoRa -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Tarjeta Métrica 1 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Nivel de Ruido Espectral</span>
+<span class="font-headline-md text-headline-md text-primary mt-space-xxs">-116 dBm</span>
+<span class="font-body-sm text-body-sm text-tertiary-container mt-space-xxs font-semibold">Canal 915 MHz Limpio</span>
+</div>
+<div class="p-space-sm rounded-full bg-surface-container text-secondary">
+<span class="material-symbols-outlined text-[24px]">graphic_eq</span>
+</div>
+</div>
+<!-- Tarjeta Métrica 2 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Tasa de Entrega de Paquetes</span>
+<span class="font-headline-md text-headline-md text-primary mt-space-xxs">99.4 %</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-space-xxs">Ventana de 60 minutos</span>
+</div>
+<div class="p-space-sm rounded-full bg-surface-container text-tertiary-container">
+<span class="material-symbols-outlined text-[24px]">network_check</span>
+</div>
+</div>
+<!-- Tarjeta Métrica 3 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Unidades de Respuesta en Zona</span>
+<span class="font-headline-md text-headline-md text-primary mt-space-xxs">03 Móviles</span>
+<span class="font-body-sm text-body-sm text-error mt-space-xxs font-semibold">Patrulla Alfa-2 a 3.4 km de CS-002</span>
+</div>
+<div class="p-space-sm rounded-full bg-error-container text-error">
+<span class="material-symbols-outlined text-[24px]">nature_people</span>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

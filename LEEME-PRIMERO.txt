@@ -1,0 +1,18 @@
+PAQUETE DE PUBLICACION — CLIC SEGURO
+
+1) Descomprime este ZIP.
+2) Sube el CONTENIDO de la carpeta clic-seguro-deploy a la raiz de tu repositorio clic-seguro.
+3) Confirma los cambios en la rama main.
+4) En GitHub: Settings > Pages > Build and deployment > Source: GitHub Actions.
+5) En Actions, espera a que termine el flujo "Publicar interfaces en GitHub Pages".
+
+La guia completa esta en README-PUBLICACION.md.
+
+Rutas previstas:
+/web/          Centro de Control
+/crm/          CRM
+/erp/          ERP
+/presentacion/ Plan de Evaluacion
+
+Nota: no se sube una aplicacion ya compilada; GitHub Actions instala las dependencias,
+compila cada proyecto y publica el sitio. Los visitantes solo necesitan un navegador.

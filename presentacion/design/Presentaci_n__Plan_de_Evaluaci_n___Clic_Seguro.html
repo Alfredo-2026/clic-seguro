@@ -1,0 +1,1440 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan de Evaluación de 7 Pasos – Clic Seguro</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3408b214e4a96e5e===../../tailwind.config.js">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        navy: {
+          DEFAULT: '#10243A',
+          deep: '#0B1A2B',
+          soft: '#1A3452',
+        },
+        tech: {
+          DEFAULT: '#1769AA',
+          light: '#E8F2FA',
+        },
+        cyan: {
+          DEFAULT: '#22B8CF',
+          light: '#E6F8FB',
+        },
+        success: {
+          DEFAULT: '#20A477',
+          light: '#E6F6F0',
+        },
+        warning: {
+          DEFAULT: '#F2A541',
+          light: '#FEF5E7',
+        },
+        surface: {
+          DEFAULT: '#FFFFFF',
+          alt: '#F2F5F8',
+        },
+        ink: {
+          DEFAULT: '#10243A',
+          muted: '#4A5D73',
+          subtle: '#64748B',
+        },
+        line: {
+          DEFAULT: '#DCE4ED',
+        },
+      },
+      fontFamily: {
+        headline: ['"Alata"', 'sans-serif'],
+        body: ['"Instrument Sans"', 'sans-serif'],
+        mono: ['"Source Code Pro"', 'monospace'],
+      },
+    },
+  },
+};
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .slide {
+      display: none;
+      opacity: 0;
+      transform: translateY(6px);
+      transition: opacity 260ms ease, transform 260ms ease;
+    }
+    .slide.active {
+      display: flex;
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .bg-tech-grid {
+      background-image:
+        linear-gradient(to right, rgba(34, 184, 207, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(34, 184, 207, 0.08) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .bg-light-grid {
+      background-image:
+        linear-gradient(to right, rgba(16, 36, 58, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(16, 36, 58, 0.04) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    #deck-wrapper:fullscreen {
+      background-color: #0B1A2B;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    #deck-wrapper:fullscreen #slide-stage {
+      max-width: 1360px;
+      max-height: calc(100vh - 128px);
+    }
+  </style>
+</head>
+<body class="bg-navy-deep text-ink font-body antialiased">
+  <div id="deck-wrapper" class="min-h-screen flex flex-col justify-between px-4 py-3 lg:px-8 lg:py-4 gap-3">
+
+    <!-- TOP PRESENTATION CHROME -->
+    <header class="w-full max-w-[1220px] mx-auto flex items-center justify-between gap-4 bg-navy rounded-xl px-4 py-2.5 border border-navy-soft text-surface">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-8 h-8 rounded-lg bg-tech flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-surface text-[20px]">shield_with_heart</span>
+        </div>
+        <div class="min-w-0">
+          <p class="font-headline text-sm tracking-wide text-surface leading-tight truncate">CLIC SEGURO</p>
+          <p class="text-[11px] text-cyan font-mono tracking-wider uppercase truncate">Plan de Evaluación · 7 Pasos</p>
+        </div>
+      </div>
+
+      <!-- SECTION NAVIGATION -->
+      <nav aria-label="Navegación por secciones" class="hidden md:flex items-center gap-1.5 bg-navy-deep/70 p-1 rounded-lg border border-navy-soft">
+        <button type="button" data-section="0" class="section-btn px-3 py-1.5 rounded-md text-xs font-medium transition-colors text-surface/80 hover:text-surface">
+          1. Contexto y Alcance
+        </button>
+        <button type="button" data-section="1" class="section-btn px-3 py-1.5 rounded-md text-xs font-medium transition-colors text-surface/80 hover:text-surface">
+          2. Metodología
+        </button>
+        <button type="button" data-section="2" class="section-btn px-3 py-1.5 rounded-md text-xs font-medium transition-colors text-surface/80 hover:text-surface">
+          3. Plan Operativo
+        </button>
+        <button type="button" data-section="3" class="section-btn px-3 py-1.5 rounded-md text-xs font-medium transition-colors text-surface/80 hover:text-surface">
+          4. Resultados y Cierre
+        </button>
+      </nav>
+
+      <!-- INDEX & FULLSCREEN CONTROLS -->
+      <div class="flex items-center gap-2 relative">
+        <button id="btn-index" type="button" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-soft hover:bg-tech text-xs font-medium text-surface transition-colors">
+          <span class="material-symbols-outlined text-[16px]">grid_view</span>
+          <span>Índice</span>
+        </button>
+        <button id="btn-fullscreen" type="button" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-tech hover:bg-cyan hover:text-navy text-xs font-medium text-surface transition-colors" title="Pantalla completa (F)">
+          <span id="fullscreen-icon" class="material-symbols-outlined text-[16px]">fullscreen</span>
+          <span class="hidden sm:inline">Pantalla completa</span>
+        </button>
+
+        <!-- SLIDE INDEX POPOVER -->
+        <div id="index-popover" class="hidden absolute right-0 top-11 w-80 bg-surface text-ink rounded-xl shadow-2xl border border-line p-3 z-50">
+          <div class="flex items-center justify-between pb-2 mb-2 border-b border-line">
+            <span class="font-headline text-xs uppercase tracking-wider text-navy">Índice de Diapositivas</span>
+            <button id="btn-close-index" type="button" class="text-ink-muted hover:text-navy">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+          <div id="index-list" class="max-h-72 overflow-y-auto grid grid-cols-1 gap-1 text-xs"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 16:9 SLIDE STAGE -->
+    <main class="w-full flex-1 flex items-center justify-center">
+      <div id="slide-stage" class="w-full max-w-[1220px] aspect-video bg-surface rounded-2xl shadow-2xl overflow-hidden relative border border-navy-soft flex flex-col">
+
+        <!-- ==================== SLIDE 1: PORTADA ==================== -->
+        <section class="slide active w-full h-full flex-col justify-between bg-navy bg-tech-grid text-surface p-10 lg:p-12" data-title="Portada" data-section="0">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-navy-soft border border-cyan/30">
+              <span class="w-2 h-2 rounded-full bg-cyan"></span>
+              <span class="font-mono text-xs tracking-wider text-cyan uppercase">Proyecto Tecnológico · Red LoRa</span>
+            </div>
+            <span class="font-mono text-xs text-surface/60">IHC · UNIDAD 5 · PRESENTACIÓN ACADÉMICA</span>
+          </div>
+
+          <div class="grid grid-cols-12 gap-8 items-center my-auto">
+            <div class="col-span-7 flex flex-col gap-5">
+              <div class="flex flex-col gap-2">
+                <p class="font-mono text-sm uppercase tracking-widest text-cyan font-semibold">Sistema Tecnológico Clic Seguro</p>
+                <h1 class="font-headline text-4xl lg:text-5xl leading-tight text-surface text-balance">
+                  PLAN DE EVALUACIÓN DE 7 PASOS
+                </h1>
+              </div>
+              <p class="text-base lg:text-lg text-surface/85 leading-relaxed max-w-xl text-pretty">
+                Evaluación del desempeño, usabilidad, aceptación y seguridad desde la Interacción Humano-Computadora.
+              </p>
+              <div class="flex items-center gap-4 pt-2">
+                <div class="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-navy-soft border border-line/15">
+                  <span class="material-symbols-outlined text-cyan text-[18px]">sensors</span>
+                  <span class="text-xs font-medium text-surface/90">Nodos Autónomos LoRa</span>
+                </div>
+                <div class="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-navy-soft border border-line/15">
+                  <span class="material-symbols-outlined text-success text-[18px]">fact_check</span>
+                  <span class="text-xs font-medium text-surface/90">Web · CRM · ERP</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cover Visual: Emergency Device + LoRa Mesh + Control Center -->
+            <div class="col-span-5 flex items-center justify-center">
+              <div class="w-full bg-navy-deep/80 rounded-2xl border border-tech/40 p-5 shadow-xl">
+                <svg viewBox="0 0 380 260" class="w-full h-auto" aria-label="Diagrama de red LoRa Clic Seguro">
+                  <!-- Connection lines -->
+                  <path d="M72 185 Q130 130 190 135" fill="none" stroke="#22B8CF" stroke-width="2" stroke-dasharray="5 4"></path>
+                  <path d="M190 135 Q245 85 305 82" fill="none" stroke="#1769AA" stroke-width="2.5"></path>
+                  <path d="M72 185 Q180 215 245 180" fill="none" stroke="#1769AA" stroke-width="1.8" stroke-dasharray="4 4"></path>
+                  <path d="M245 180 Q285 135 305 82" fill="none" stroke="#22B8CF" stroke-width="2"></path>
+                  <!-- LoRa signal arcs -->
+                  <path d="M92 162 A24 24 0 0 1 112 182" fill="none" stroke="#22B8CF" stroke-width="2" stroke-linecap="round"></path>
+                  <path d="M98 152 A36 36 0 0 1 126 180" fill="none" stroke="#22B8CF" stroke-width="1.5" stroke-opacity="0.6" stroke-linecap="round"></path>
+                  <!-- Node 1: Emergency Button Device -->
+                  <rect x="24" y="150" width="76" height="82" rx="12" fill="#10243A" stroke="#22B8CF" stroke-width="2"></rect>
+                  <circle cx="62" cy="184" r="18" fill="#F2A541"></circle>
+                  <circle cx="62" cy="184" r="11" fill="#FFFFFF" fill-opacity="0.25"></circle>
+                  <text x="62" y="220" text-anchor="middle" fill="#FFFFFF" font-size="9" font-family="Source Code Pro">BOTÓN SOS</text>
+                  <!-- Node 2: Repeater Node -->
+                  <circle cx="190" cy="135" r="24" fill="#1769AA" stroke="#22B8CF" stroke-width="2"></circle>
+                  <circle cx="190" cy="135" r="8" fill="#FFFFFF"></circle>
+                  <text x="190" y="174" text-anchor="middle" fill="#22B8CF" font-size="9" font-family="Source Code Pro">NODO LoRa</text>
+                  <!-- Node 3: Secondary Node -->
+                  <circle cx="245" cy="180" r="18" fill="#10243A" stroke="#1769AA" stroke-width="2"></circle>
+                  <circle cx="245" cy="180" r="6" fill="#22B8CF"></circle>
+                  <text x="245" y="210" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.75" font-size="8.5" font-family="Source Code Pro">REPETIDOR</text>
+                  <!-- Control Center -->
+                  <rect x="255" y="24" width="106" height="76" rx="10" fill="#10243A" stroke="#20A477" stroke-width="2"></rect>
+                  <rect x="265" y="34" width="86" height="42" rx="4" fill="#0B1A2B"></rect>
+                  <rect x="271" y="40" width="32" height="14" rx="2" fill="#20A477" fill-opacity="0.35"></rect>
+                  <rect x="308" y="40" width="36" height="14" rx="2" fill="#1769AA" fill-opacity="0.5"></rect>
+                  <rect x="271" y="59" width="73" height="10" rx="2" fill="#22B8CF" fill-opacity="0.25"></rect>
+                  <text x="308" y="91" text-anchor="middle" fill="#20A477" font-size="8.5" font-family="Source Code Pro">CENTRO DE CONTROL</text>
+                </svg>
+                <div class="flex items-center justify-between pt-2 border-t border-navy-soft text-[11px] font-mono text-surface/75">
+                  <span>TELEMETRÍA LoRa</span>
+                  <span class="text-success">ENLACE ACTIVO</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-3 border-t border-navy-soft text-xs text-surface/65 font-mono">
+            <span>CLIC SEGURO · DOCUMENTO DE EVALUACIÓN</span>
+            <span>DIAPOSITIVA 01 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 2: CONTEXTO DEL PROYECTO ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface p-8 lg:p-10" data-title="¿Qué es Clic Seguro?" data-section="0">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">01 · Contexto del Proyecto</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">¿Qué es Clic Seguro?</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-tech-light text-tech text-xs font-medium">Arquitectura Hardware + Red</span>
+          </div>
+
+          <div class="flex flex-col gap-5 my-auto">
+            <p class="text-sm lg:text-base text-ink-muted max-w-4xl">
+              Clic Seguro es un sistema de <strong class="text-navy">botones de emergencia autónomos</strong> que utiliza comunicación <strong class="text-tech">LoRa</strong> de largo alcance y bajo consumo para transmitir alertas entre nodos hasta alcanzar un punto de control digital.
+            </p>
+
+            <!-- Transmission Diagram -->
+            <div class="bg-surface-alt rounded-xl border border-line p-4">
+              <p class="font-mono text-[11px] uppercase tracking-wider text-ink-muted mb-3">Flujo de transmisión de alerta</p>
+              <div class="grid grid-cols-4 gap-3 items-center">
+                <div class="bg-surface rounded-lg p-3 border border-tech/40 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-warning-light text-warning flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined">emergency</span>
+                  </div>
+                  <div>
+                    <p class="text-xs font-semibold text-navy">1. Activación</p>
+                    <p class="text-[11px] text-ink-muted">Botón + ESP32 LoRa</p>
+                  </div>
+                </div>
+                <div class="bg-surface rounded-lg p-3 border border-cyan/40 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-cyan-light text-tech flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined">cell_tower</span>
+                  </div>
+                  <div>
+                    <p class="text-xs font-semibold text-navy">2. Retransmisión</p>
+                    <p class="text-[11px] text-ink-muted">Red de nodos repetidores</p>
+                  </div>
+                </div>
+                <div class="bg-surface rounded-lg p-3 border border-tech/40 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-tech-light text-tech flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined">router</span>
+                  </div>
+                  <div>
+                    <p class="text-xs font-semibold text-navy">3. Recepción</p>
+                    <p class="text-[11px] text-ink-muted">Gateway principal</p>
+                  </div>
+                </div>
+                <div class="bg-navy rounded-lg p-3 text-surface flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-success text-surface flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined">monitoring</span>
+                  </div>
+                  <div>
+                    <p class="text-xs font-semibold">4. Monitoreo</p>
+                    <p class="text-[11px] text-cyan">Centro de control</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7 Hardware/System Components -->
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-wider text-ink-muted mb-2.5">Componentes del ecosistema físico</p>
+              <div class="grid grid-cols-4 gap-2.5">
+                <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-alt border border-line">
+                  <span class="material-symbols-outlined text-warning text-[20px]">radio_button_checked</span>
+                  <span class="text-xs font-medium text-navy">Botón físico de emergencia</span>
+                </div>
+                <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-alt border border-line">
+                  <span class="material-symbols-outlined text-tech text-[20px]">memory</span>
+                  <span class="text-xs font-medium text-navy">Microcontrolador ESP32 LoRa</span>
+                </div>
+                <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-alt border border-line">
+                  <span class="material-symbols-outlined text-cyan text-[20px]">tv</span>
+                  <span class="text-xs font-medium text-navy">Pantalla LCD informativa</span>
+                </div>
+                <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-alt border border-line">
+                  <span class="material-symbols-outlined text-warning text-[20px]">notifications_active</span>
+                  <span class="text-xs font-medium text-navy">Indicadores LED y señales sonoras</span>
+                </div>
+                <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-alt border border-line">
+                  <span class="material-symbols-outlined text-success text-[20px]">solar_power</span>
+                  <span class="text-xs font-medium text-navy">Batería recargable y panel solar</span>
+                </div>
+                <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-alt border border-line">
+                  <span class="material-symbols-outlined text-tech text-[20px]">hub</span>
+                  <span class="text-xs font-medium text-navy">Red de nodos repetidores</span>
+                </div>
+                <div class="col-span-2 flex items-center gap-2.5 p-2.5 rounded-lg bg-navy text-surface">
+                  <span class="material-symbols-outlined text-cyan text-[20px]">settings_input_antenna</span>
+                  <span class="text-xs font-medium">Gateway o receptor principal conectado al sistema central</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>CONTEXTO · 02 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 3: ¿POR QUÉ EVALUAR? ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface p-8 lg:p-10" data-title="Más allá del funcionamiento técnico" data-section="0">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">02 · Fundamento en IHC</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">Más allá del funcionamiento técnico</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-surface-alt border border-line text-navy text-xs font-medium">Unidad 5 · Interacción Humano-Computadora</span>
+          </div>
+
+          <div class="grid grid-cols-12 gap-6 items-center my-auto">
+            <div class="col-span-5 flex flex-col gap-4">
+              <p class="text-sm lg:text-base text-ink-muted leading-relaxed">
+                De acuerdo con la <strong class="text-navy">Unidad 5 de Interacción Humano-Computadora</strong>, evaluar un sistema implica comprobar que las personas pueden utilizarlo correctamente y que satisface sus necesidades reales de operación.
+              </p>
+
+              <blockquote class="bg-navy text-surface rounded-xl p-5 border-l-4 border-cyan shadow-md">
+                <span class="material-symbols-outlined text-cyan text-[24px] mb-1">format_quote</span>
+                <p class="font-headline text-base lg:text-lg leading-snug text-balance">
+                  &#34;No basta con comprobar que el sistema funciona técnicamente; también debe funcionar para las personas&#34;.
+                </p>
+              </blockquote>
+            </div>
+
+            <div class="col-span-7 grid grid-cols-2 gap-4">
+              <div class="bg-surface-alt rounded-xl p-4 border border-line flex flex-col gap-2">
+                <div class="w-10 h-10 rounded-lg bg-tech-light text-tech flex items-center justify-center">
+                  <span class="material-symbols-outlined">touch_app</span>
+                </div>
+                <h3 class="font-headline text-lg text-navy">Usabilidad</h3>
+                <p class="text-xs lg:text-sm text-ink-muted">Facilidad para comprender y utilizar las interfaces sin confusión.</p>
+              </div>
+
+              <div class="bg-surface-alt rounded-xl p-4 border border-line flex flex-col gap-2">
+                <div class="w-10 h-10 rounded-lg bg-cyan-light text-tech flex items-center justify-center">
+                  <span class="material-symbols-outlined">speed</span>
+                </div>
+                <h3 class="font-headline text-lg text-navy">Desempeño</h3>
+                <p class="text-xs lg:text-sm text-ink-muted">Rapidez y eficacia al realizar tareas críticas de monitoreo.</p>
+              </div>
+
+              <div class="bg-surface-alt rounded-xl p-4 border border-line flex flex-col gap-2">
+                <div class="w-10 h-10 rounded-lg bg-warning-light text-warning flex items-center justify-center">
+                  <span class="material-symbols-outlined">lock</span>
+                </div>
+                <h3 class="font-headline text-lg text-navy">Seguridad</h3>
+                <p class="text-xs lg:text-sm text-ink-muted">Protección de información, trazabilidad y control de accesos.</p>
+              </div>
+
+              <div class="bg-surface-alt rounded-xl p-4 border border-line flex flex-col gap-2">
+                <div class="w-10 h-10 rounded-lg bg-success-light text-success flex items-center justify-center">
+                  <span class="material-symbols-outlined">sentiment_satisfied</span>
+                </div>
+                <h3 class="font-headline text-lg text-navy">Satisfacción</h3>
+                <p class="text-xs lg:text-sm text-ink-muted">Percepción, comodidad y confianza de los usuarios al operar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>FUNDAMENTO · 03 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 4: LOS TRES SISTEMAS ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface p-8 lg:p-10" data-title="Alcance de la evaluación" data-section="0">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">03 · Ecosistema de Software</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">Alcance de la evaluación</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-tech-light text-tech text-xs font-medium">3 Plataformas Integradas</span>
+          </div>
+
+          <div class="grid grid-cols-3 gap-5 my-auto items-stretch">
+            <!-- WEB -->
+            <div class="bg-surface-alt rounded-xl border border-line p-4 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2.5 mb-3">
+                  <div class="w-9 h-9 rounded-lg bg-navy text-cyan flex items-center justify-center">
+                    <span class="material-symbols-outlined text-[20px]">dashboard</span>
+                  </div>
+                  <div>
+                    <p class="font-mono text-[10px] uppercase tracking-wider text-tech font-semibold">Módulo 01</p>
+                    <h3 class="font-headline text-base text-navy">WEB – Centro de control</h3>
+                  </div>
+                </div>
+                <ul class="space-y-1.5 text-xs text-ink-muted">
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-tech"></span>Dashboard en tiempo real</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-tech"></span>Monitoreo de nodos LoRa</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-tech"></span>Mapa de cobertura</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-tech"></span>Alertas y emergencias</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-tech"></span>Historial y reportes</li>
+                </ul>
+              </div>
+              <!-- Mini UI Illustration: Web Dashboard -->
+              <div class="bg-navy rounded-lg p-2.5 border border-navy-soft">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="w-12 h-1.5 rounded bg-cyan/60"></span>
+                  <span class="w-3 h-3 rounded-full bg-success"></span>
+                </div>
+                <div class="grid grid-cols-3 gap-1.5">
+                  <div class="col-span-2 h-12 rounded bg-navy-soft border border-tech/40 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-cyan text-[18px]">map</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <div class="h-5 rounded bg-warning/25 border border-warning/60"></div>
+                    <div class="h-6 rounded bg-tech/30"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- CRM -->
+            <div class="bg-surface-alt rounded-xl border border-line p-4 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2.5 mb-3">
+                  <div class="w-9 h-9 rounded-lg bg-tech text-surface flex items-center justify-center">
+                    <span class="material-symbols-outlined text-[20px]">support_agent</span>
+                  </div>
+                  <div>
+                    <p class="font-mono text-[10px] uppercase tracking-wider text-tech font-semibold">Módulo 02</p>
+                    <h3 class="font-headline text-base text-navy">CRM – Relaciones y atención</h3>
+                  </div>
+                </div>
+                <ul class="space-y-1.5 text-xs text-ink-muted">
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>Organizaciones y clientes</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>Gestión de contactos</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>Seguimiento de incidencias</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>Solicitudes de soporte</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>Satisfacción y retroalimentación</li>
+                </ul>
+              </div>
+              <!-- Mini UI Illustration: CRM -->
+              <div class="bg-surface rounded-lg p-2.5 border border-line">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="w-16 h-1.5 rounded bg-navy/30"></span>
+                  <span class="px-1.5 py-0.5 rounded bg-success-light text-success text-[9px] font-mono">TICKET #42</span>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="h-4 rounded bg-surface-alt border border-line flex items-center px-1.5 gap-1">
+                    <span class="w-2 h-2 rounded-full bg-warning"></span>
+                    <span class="w-20 h-1.5 rounded bg-ink-muted/30"></span>
+                  </div>
+                  <div class="h-4 rounded bg-surface-alt border border-line flex items-center px-1.5 gap-1">
+                    <span class="w-2 h-2 rounded-full bg-success"></span>
+                    <span class="w-24 h-1.5 rounded bg-ink-muted/30"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ERP -->
+            <div class="bg-surface-alt rounded-xl border border-line p-4 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2.5 mb-3">
+                  <div class="w-9 h-9 rounded-lg bg-success text-surface flex items-center justify-center">
+                    <span class="material-symbols-outlined text-[20px]">inventory_2</span>
+                  </div>
+                  <div>
+                    <p class="font-mono text-[10px] uppercase tracking-wider text-success font-semibold">Módulo 03</p>
+                    <h3 class="font-headline text-base text-navy">ERP – Administración operativa</h3>
+                  </div>
+                </div>
+                <ul class="space-y-1.5 text-xs text-ink-muted">
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Ventas y servicios</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Compras y adquisiciones</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Inventario y almacenes</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Proyectos de campo</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Mantenimiento preventivo</li>
+                </ul>
+              </div>
+              <!-- Mini UI Illustration: ERP -->
+              <div class="bg-surface rounded-lg p-2.5 border border-line">
+                <div class="grid grid-cols-3 gap-1 mb-1.5">
+                  <div class="h-3 rounded bg-tech-light"></div>
+                  <div class="h-3 rounded bg-tech-light"></div>
+                  <div class="h-3 rounded bg-tech-light"></div>
+                </div>
+                <div class="space-y-1">
+                  <div class="h-3 rounded bg-surface-alt"></div>
+                  <div class="h-3 rounded bg-surface-alt"></div>
+                  <div class="h-3 rounded bg-surface-alt"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>ALCANCE · 04 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 5: VISIÓN GENERAL 7 PASOS ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface bg-light-grid p-8 lg:p-10" data-title="Metodología de evaluación" data-section="1">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">04 · Visión General</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">Metodología de evaluación</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-navy text-cyan text-xs font-mono">7 PASOS SECUENCIALES</span>
+          </div>
+
+          <div class="flex flex-col gap-5 my-auto">
+            <!-- Row 1: Steps 1 to 4 -->
+            <div class="grid grid-cols-4 gap-4">
+              <div class="bg-surface rounded-xl border border-line p-4 shadow-sm flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="w-8 h-8 rounded-lg bg-navy text-surface font-mono text-sm font-bold flex items-center justify-center">01</span>
+                  <span class="material-symbols-outlined text-tech">target</span>
+                </div>
+                <h3 class="font-headline text-sm text-navy">Definir el alcance</h3>
+                <p class="text-xs text-ink-muted">Delimitar módulos, usuarios, tareas críticas y contexto de uso.</p>
+              </div>
+
+              <div class="bg-surface rounded-xl border border-line p-4 shadow-sm flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="w-8 h-8 rounded-lg bg-navy text-surface font-mono text-sm font-bold flex items-center justify-center">02</span>
+                  <span class="material-symbols-outlined text-tech">rule</span>
+                </div>
+                <h3 class="font-headline text-sm text-navy">Establecer criterios</h3>
+                <p class="text-xs text-ink-muted">Fijar indicadores medibles de eficacia, eficiencia y seguridad.</p>
+              </div>
+
+              <div class="bg-surface rounded-xl border border-line p-4 shadow-sm flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="w-8 h-8 rounded-lg bg-tech text-surface font-mono text-sm font-bold flex items-center justify-center">03</span>
+                  <span class="material-symbols-outlined text-cyan">assignment</span>
+                </div>
+                <h3 class="font-headline text-sm text-navy">Seleccionar métodos</h3>
+                <p class="text-xs text-ink-muted">Elegir técnicas de evaluación e instrumentos de registro.</p>
+              </div>
+
+              <div class="bg-surface rounded-xl border border-line p-4 shadow-sm flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="w-8 h-8 rounded-lg bg-tech text-surface font-mono text-sm font-bold flex items-center justify-center">04</span>
+                  <span class="material-symbols-outlined text-cyan">science</span>
+                </div>
+                <h3 class="font-headline text-sm text-navy">Preparar el ambiente</h3>
+                <p class="text-xs text-ink-muted">Acondicionar laboratorio, cuentas demo, nodos y voluntarios.</p>
+              </div>
+            </div>
+
+            <!-- Row 2: Steps 5 to 7 -->
+            <div class="grid grid-cols-3 gap-4 max-w-4xl mx-auto w-full">
+              <div class="bg-surface rounded-xl border border-tech/40 p-4 shadow-sm flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="w-8 h-8 rounded-lg bg-cyan text-navy font-mono text-sm font-bold flex items-center justify-center">05</span>
+                  <span class="material-symbols-outlined text-tech">play_circle</span>
+                </div>
+                <h3 class="font-headline text-sm text-navy">Ejecutar las pruebas</h3>
+                <p class="text-xs text-ink-muted">Realizar simulacros de software y hardware recopilando evidencia.</p>
+              </div>
+
+              <div class="bg-surface rounded-xl border border-warning/50 p-4 shadow-sm flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="w-8 h-8 rounded-lg bg-warning text-navy font-mono text-sm font-bold flex items-center justify-center">06</span>
+                  <span class="material-symbols-outlined text-warning">analytics</span>
+                </div>
+                <h3 class="font-headline text-sm text-navy">Analizar resultados</h3>
+                <p class="text-xs text-ink-muted">Calcular métricas de uso y priorizar hallazgos por severidad.</p>
+              </div>
+
+              <div class="bg-navy text-surface rounded-xl p-4 shadow-md flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="w-8 h-8 rounded-lg bg-success text-surface font-mono text-sm font-bold flex items-center justify-center">07</span>
+                  <span class="material-symbols-outlined text-success">verified</span>
+                </div>
+                <h3 class="font-headline text-sm">Validar aceptación</h3>
+                <p class="text-xs text-surface/80">Aplicar mejoras, repetir pruebas y confirmar criterios de calidad.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>METODOLOGÍA · 05 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 6: PASOS 1 Y 2 ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface p-8 lg:p-10" data-title="Pasos 1 y 2: Planificación e Indicadores" data-section="1">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">05 · Pasos 1 y 2</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">Primera fase – Definir qué se evaluará y cómo se medirá</h2>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-12 gap-5 my-auto">
+            <!-- Paso 1 -->
+            <div class="col-span-4 bg-surface-alt rounded-xl border border-line p-4 flex flex-col gap-2.5">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded bg-navy text-surface font-mono text-xs font-bold">PASO 1</span>
+                <h3 class="font-headline text-base text-navy">Definir el alcance</h3>
+              </div>
+              <ul class="space-y-2 text-xs text-ink-muted">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-tech text-[16px]">check_circle</span>Identificar módulos Web, CRM y ERP.</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-tech text-[16px]">check_circle</span>Reconocer los perfiles de usuario.</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-tech text-[16px]">check_circle</span>Establecer las tareas críticas.</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-tech text-[16px]">check_circle</span>Definir las condiciones de uso.</li>
+              </ul>
+            </div>
+
+            <!-- Paso 2 -->
+            <div class="col-span-3 bg-surface-alt rounded-xl border border-line p-4 flex flex-col gap-2.5">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded bg-tech text-surface font-mono text-xs font-bold">PASO 2</span>
+                <h3 class="font-headline text-base text-navy">Criterios</h3>
+              </div>
+              <div class="flex flex-col gap-1.5 text-xs font-medium text-navy">
+                <div class="px-2.5 py-1.5 rounded bg-surface border border-line flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-success"></span>Eficacia</div>
+                <div class="px-2.5 py-1.5 rounded bg-surface border border-line flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-tech"></span>Eficiencia</div>
+                <div class="px-2.5 py-1.5 rounded bg-surface border border-line flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-cyan"></span>Satisfacción</div>
+                <div class="px-2.5 py-1.5 rounded bg-surface border border-line flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-tech"></span>Facilidad de aprendizaje</div>
+                <div class="px-2.5 py-1.5 rounded bg-surface border border-line flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-warning"></span>Seguridad</div>
+              </div>
+            </div>
+
+            <!-- Evaluation Matrix + Example -->
+            <div class="col-span-5 flex flex-col gap-3">
+              <div class="bg-surface rounded-xl border border-line p-3.5">
+                <p class="font-mono text-[11px] uppercase tracking-wider text-tech font-semibold mb-2">Matriz de evaluación</p>
+                <table class="w-full text-[11px] text-left">
+                  <thead>
+                    <tr class="border-b border-line text-ink-muted font-mono">
+                      <th class="py-1">Módulo</th>
+                      <th class="py-1">Perfil</th>
+                      <th class="py-1">Tarea crítica</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-line text-navy">
+                    <tr>
+                      <td class="py-1.5 font-semibold">WEB</td>
+                      <td class="py-1.5">Operador</td>
+                      <td class="py-1.5">Localizar alerta y nodo</td>
+                    </tr>
+                    <tr>
+                      <td class="py-1.5 font-semibold">CRM</td>
+                      <td class="py-1.5">Soporte</td>
+                      <td class="py-1.5">Registrar incidencia</td>
+                    </tr>
+                    <tr>
+                      <td class="py-1.5 font-semibold">ERP</td>
+                      <td class="py-1.5">Técnico</td>
+                      <td class="py-1.5">Asignar mantenimiento</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="bg-navy text-surface rounded-xl p-3.5 flex items-start gap-3">
+                <span class="material-symbols-outlined text-cyan text-[22px] shrink-0">visibility</span>
+                <div>
+                  <p class="font-mono text-[10px] uppercase tracking-wider text-cyan">Ejemplo de tarea crítica</p>
+                  <p class="text-xs text-surface/90 mt-0.5">
+                    Un operador debe localizar una alerta activa, identificar el nodo LoRa que la originó y consultar su estado actual.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>PASOS 1 Y 2 · 06 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 7: PASO 3 MÉTODOS E INSTRUMENTOS ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface p-8 lg:p-10" data-title="Paso 3: Métodos e Instrumentos" data-section="2">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">06 · Paso 3</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">¿Cómo obtendremos la información?</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-tech-light text-tech text-xs font-medium">4 Métodos · 6 Instrumentos</span>
+          </div>
+
+          <div class="flex flex-col gap-5 my-auto">
+            <!-- 4 Methods -->
+            <div class="grid grid-cols-4 gap-4">
+              <div class="bg-surface-alt rounded-xl border border-line p-4 flex flex-col gap-2">
+                <div class="w-9 h-9 rounded-lg bg-navy text-cyan flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">fact_check</span>
+                </div>
+                <h3 class="font-headline text-sm text-navy">Inspección por expertos</h3>
+                <p class="text-xs text-ink-muted">Revisión de consistencia, navegación, visibilidad del estado y prevención de errores.</p>
+              </div>
+
+              <div class="bg-surface-alt rounded-xl border border-line p-4 flex flex-col gap-2">
+                <div class="w-9 h-9 rounded-lg bg-tech text-surface flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">group</span>
+                </div>
+                <h3 class="font-headline text-sm text-navy">Pruebas con usuarios</h3>
+                <p class="text-xs text-ink-muted">Observar a los participantes mientras realizan tareas reales en el sistema.</p>
+              </div>
+
+              <div class="bg-surface-alt rounded-xl border border-line p-4 flex flex-col gap-2">
+                <div class="w-9 h-9 rounded-lg bg-cyan text-navy flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">forum</span>
+                </div>
+                <h3 class="font-headline text-sm text-navy">Indagación</h3>
+                <p class="text-xs text-ink-muted">Entrevistas, encuestas y comentarios sobre percepción y confianza.</p>
+              </div>
+
+              <div class="bg-surface-alt rounded-xl border border-line p-4 flex flex-col gap-2">
+                <div class="w-9 h-9 rounded-lg bg-success text-surface flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">schema</span>
+                </div>
+                <h3 class="font-headline text-sm text-navy">Evaluación analítica</h3>
+                <p class="text-xs text-ink-muted">Analizar previamente los pasos necesarios para completar cada tarea.</p>
+              </div>
+            </div>
+
+            <!-- 6 Instruments -->
+            <div class="bg-navy rounded-xl p-4 text-surface">
+              <p class="font-mono text-[11px] uppercase tracking-wider text-cyan mb-3">Instrumentos de recolección de evidencia</p>
+              <div class="grid grid-cols-3 gap-2.5 text-xs">
+                <div class="bg-navy-soft rounded-lg px-3 py-2 flex items-center gap-2 border border-line/10">
+                  <span class="material-symbols-outlined text-cyan text-[17px]">description</span>
+                  <span>Guion de tareas</span>
+                </div>
+                <div class="bg-navy-soft rounded-lg px-3 py-2 flex items-center gap-2 border border-line/10">
+                  <span class="material-symbols-outlined text-cyan text-[17px]">checklist</span>
+                  <span>Lista de cotejo</span>
+                </div>
+                <div class="bg-navy-soft rounded-lg px-3 py-2 flex items-center gap-2 border border-line/10">
+                  <span class="material-symbols-outlined text-cyan text-[17px]">poll</span>
+                  <span>Encuesta de satisfacción</span>
+                </div>
+                <div class="bg-navy-soft rounded-lg px-3 py-2 flex items-center gap-2 border border-line/10">
+                  <span class="material-symbols-outlined text-warning text-[17px]">timer</span>
+                  <span>Hoja de tiempos y errores</span>
+                </div>
+                <div class="bg-navy-soft rounded-lg px-3 py-2 flex items-center gap-2 border border-line/10">
+                  <span class="material-symbols-outlined text-warning text-[17px]">edit_note</span>
+                  <span>Bitácora de observación</span>
+                </div>
+                <div class="bg-navy-soft rounded-lg px-3 py-2 flex items-center gap-2 border border-line/10">
+                  <span class="material-symbols-outlined text-success text-[17px]">memory</span>
+                  <span>Ficha técnica LoRa</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>PASO 3 · 07 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 8: PASO 4 PREPARACIÓN ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface p-8 lg:p-10" data-title="Paso 4: Preparación de las Pruebas" data-section="2">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">07 · Paso 4</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">Preparar el entorno de evaluación</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-warning-light text-warning text-xs font-semibold">Simulacro Controlado</span>
+          </div>
+
+          <div class="grid grid-cols-12 gap-6 items-center my-auto">
+            <!-- Test Lab Illustration -->
+            <div class="col-span-5 bg-surface-alt rounded-xl border border-line p-5 flex flex-col gap-3">
+              <p class="font-mono text-[11px] uppercase tracking-wider text-tech font-semibold">Laboratorio de pruebas</p>
+              <svg viewBox="0 0 300 190" class="w-full h-auto" aria-label="Laboratorio de pruebas Clic Seguro">
+                <!-- Desk -->
+                <rect x="20" y="135" width="260" height="10" rx="4" fill="#10243A"></rect>
+                <!-- Monitor -->
+                <rect x="75" y="45" width="110" height="72" rx="6" fill="#10243A" stroke="#1769AA" stroke-width="2"></rect>
+                <rect x="83" y="53" width="94" height="54" rx="3" fill="#F2F5F8"></rect>
+                <rect x="90" y="60" width="42" height="18" rx="2" fill="#1769AA" fill-opacity="0.25"></rect>
+                <rect x="138" y="60" width="32" height="18" rx="2" fill="#20A477" fill-opacity="0.3"></rect>
+                <rect x="90" y="84" width="80" height="16" rx="2" fill="#22B8CF" fill-opacity="0.25"></rect>
+                <rect x="122" y="117" width="16" height="18" fill="#10243A"></rect>
+                <!-- Participant -->
+                <circle cx="44" cy="78" r="14" fill="#1769AA"></circle>
+                <path d="M24 132 C24 108 64 108 64 132" fill="#10243A"></path>
+                <!-- Clic Seguro Device & Gateway -->
+                <rect x="208" y="90" width="54" height="44" rx="8" fill="#FFFFFF" stroke="#22B8CF" stroke-width="2"></rect>
+                <circle cx="235" cy="110" r="10" fill="#F2A541"></circle>
+                <path d="M235 82 L235 66" stroke="#1769AA" stroke-width="2.5" stroke-linecap="round"></path>
+                <circle cx="235" cy="64" r="3" fill="#22B8CF"></circle>
+                <text x="235" y="162" text-anchor="middle" fill="#10243A" font-size="9" font-family="Source Code Pro">NODO + GATEWAY</text>
+              </svg>
+              <div class="bg-warning-light border border-warning rounded-lg p-3 flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-warning text-[20px] shrink-0">warning</span>
+                <p class="text-xs text-navy font-medium">
+                  Las pruebas de alertas se realizarán mediante <strong>simulacros controlados</strong> y nunca mediante emergencias reales.
+                </p>
+              </div>
+            </div>
+
+            <!-- 6 Preparation Items -->
+            <div class="col-span-7 grid grid-cols-2 gap-3">
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-3">
+                <span class="material-symbols-outlined text-tech text-[22px]">groups</span>
+                <div>
+                  <h3 class="font-headline text-sm text-navy">Grupo piloto</h3>
+                  <p class="text-xs text-ink-muted mt-0.5">Participación inicial de 3 a 5 voluntarios representativos.</p>
+                </div>
+              </div>
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-3">
+                <span class="material-symbols-outlined text-tech text-[22px]">manage_accounts</span>
+                <div>
+                  <h3 class="font-headline text-sm text-navy">Datos de demostración</h3>
+                  <p class="text-xs text-ink-muted mt-0.5">Cuentas de prueba aisladas por rol y escenarios simulados.</p>
+                </div>
+              </div>
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-3">
+                <span class="material-symbols-outlined text-cyan text-[22px]">devices</span>
+                <div>
+                  <h3 class="font-headline text-sm text-navy">Equipos de prueba</h3>
+                  <p class="text-xs text-ink-muted mt-0.5">Navegadores actualizados y dispositivos de escritorio/móvil.</p>
+                </div>
+              </div>
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-3">
+                <span class="material-symbols-outlined text-cyan text-[22px]">router</span>
+                <div>
+                  <h3 class="font-headline text-sm text-navy">Nodos LoRa y receptor</h3>
+                  <p class="text-xs text-ink-muted mt-0.5">Integración física si los dispositivos están disponibles.</p>
+                </div>
+              </div>
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-3">
+                <span class="material-symbols-outlined text-success text-[22px]">thermostat</span>
+                <div>
+                  <h3 class="font-headline text-sm text-navy">Condiciones ambientales</h3>
+                  <p class="text-xs text-ink-muted mt-0.5">Registro de conectividad, distancia e interferencias.</p>
+                </div>
+              </div>
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-3">
+                <span class="material-symbols-outlined text-success text-[22px]">verified_user</span>
+                <div>
+                  <h3 class="font-headline text-sm text-navy">Consentimiento informado</h3>
+                  <p class="text-xs text-ink-muted mt-0.5">Autorización ética y protección de datos personales.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>PASO 4 · 08 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 9: PASO 5 EJECUCIÓN ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface p-8 lg:p-10" data-title="Paso 5: Ejecución de las Pruebas" data-section="2">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">08 · Paso 5</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">Poner a prueba Clic Seguro</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-tech-light text-tech text-xs font-medium">Software vs. Hardware</span>
+          </div>
+
+          <div class="flex flex-col gap-4 my-auto">
+            <!-- 3 Blocks -->
+            <div class="grid grid-cols-3 gap-4">
+              <div class="bg-surface-alt rounded-xl border border-line p-4">
+                <div class="flex items-center gap-2 mb-2.5">
+                  <span class="material-symbols-outlined text-tech">web</span>
+                  <h3 class="font-headline text-base text-navy">Pruebas Web</h3>
+                </div>
+                <ul class="space-y-1.5 text-xs text-ink-muted">
+                  <li>• Localizar nodos en la red.</li>
+                  <li>• Interpretar alertas activas.</li>
+                  <li>• Consultar mapas de cobertura.</li>
+                  <li>• Revisar historiales y reportes.</li>
+                </ul>
+              </div>
+
+              <div class="bg-surface-alt rounded-xl border border-line p-4">
+                <div class="flex items-center gap-2 mb-2.5">
+                  <span class="material-symbols-outlined text-cyan">business_center</span>
+                  <h3 class="font-headline text-base text-navy">Pruebas CRM y ERP</h3>
+                </div>
+                <ul class="space-y-1.5 text-xs text-ink-muted">
+                  <li>• Registrar incidencias de soporte.</li>
+                  <li>• Asignar responsables técnicos.</li>
+                  <li>• Consultar organizaciones y clientes.</li>
+                  <li>• Gestionar inventarios y servicios.</li>
+                </ul>
+              </div>
+
+              <div class="bg-navy text-surface rounded-xl p-4 border border-tech">
+                <div class="flex items-center gap-2 mb-2.5">
+                  <span class="material-symbols-outlined text-cyan">sensors</span>
+                  <h3 class="font-headline text-base">Pruebas de hardware y LoRa</h3>
+                </div>
+                <ul class="space-y-1.5 text-xs text-surface/85">
+                  <li>• Activación física del botón.</li>
+                  <li>• Recepción y retransmisión entre nodos.</li>
+                  <li>• Confirmaciones visuales y sonoras.</li>
+                  <li>• Medición de latencia y energía.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- End-to-end flow -->
+            <div class="bg-surface-alt rounded-xl border border-line p-3.5">
+              <p class="font-mono text-[10px] uppercase tracking-wider text-ink-muted mb-2">Flujo operativo bajo evaluación</p>
+              <div class="flex items-center justify-between gap-2 text-xs font-medium text-navy">
+                <span class="px-2.5 py-1.5 rounded-lg bg-surface border border-line">Usuario</span>
+                <span class="material-symbols-outlined text-tech text-[16px]">arrow_forward</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-warning-light border border-warning text-navy">Botón de emergencia</span>
+                <span class="material-symbols-outlined text-tech text-[16px]">arrow_forward</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-surface border border-line">Nodo LoRa</span>
+                <span class="material-symbols-outlined text-tech text-[16px]">arrow_forward</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-surface border border-line">Nodos repetidores</span>
+                <span class="material-symbols-outlined text-tech text-[16px]">arrow_forward</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-surface border border-line">Gateway</span>
+                <span class="material-symbols-outlined text-tech text-[16px]">arrow_forward</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-navy text-cyan">Centro de control</span>
+              </div>
+            </div>
+
+            <!-- Hardware prerequisite note -->
+            <div class="bg-warning-light border border-warning rounded-lg px-4 py-2.5 flex items-center gap-2.5 text-xs text-navy">
+              <span class="material-symbols-outlined text-warning text-[18px]">info</span>
+              <span><strong>Diferenciación clave:</strong> Las pruebas de interfaz pueden ejecutarse en entorno web, mientras que las pruebas físicas de hardware requieren dispositivos LoRa reales disponibles y configurados.</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>PASO 5 · 09 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 10: PASO 6 ANÁLISIS ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface p-8 lg:p-10" data-title="Paso 6: Análisis de Resultados" data-section="3">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">09 · Paso 6</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">¿Cómo sabremos si funciona correctamente?</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-surface-alt border border-line text-navy text-xs font-mono">DASHBOARD DE INDICADORES</span>
+          </div>
+
+          <div class="grid grid-cols-12 gap-4 my-auto">
+            <!-- Left: 5 UX Indicators + Formulas -->
+            <div class="col-span-7 flex flex-col gap-3">
+              <div class="grid grid-cols-5 gap-2 text-center">
+                <div class="bg-surface-alt rounded-lg p-2 border border-line">
+                  <span class="material-symbols-outlined text-tech text-[18px]">timer</span>
+                  <p class="text-[11px] font-semibold text-navy mt-0.5">Tiempo</p>
+                </div>
+                <div class="bg-surface-alt rounded-lg p-2 border border-line">
+                  <span class="material-symbols-outlined text-success text-[18px]">check_circle</span>
+                  <p class="text-[11px] font-semibold text-navy mt-0.5">Tasa de éxito</p>
+                </div>
+                <div class="bg-surface-alt rounded-lg p-2 border border-line">
+                  <span class="material-symbols-outlined text-warning text-[18px]">error</span>
+                  <p class="text-[11px] font-semibold text-navy mt-0.5">Errores</p>
+                </div>
+                <div class="bg-surface-alt rounded-lg p-2 border border-line">
+                  <span class="material-symbols-outlined text-cyan text-[18px]">bolt</span>
+                  <p class="text-[11px] font-semibold text-navy mt-0.5">Eficiencia</p>
+                </div>
+                <div class="bg-surface-alt rounded-lg p-2 border border-line">
+                  <span class="material-symbols-outlined text-tech text-[18px]">psychology</span>
+                  <p class="text-[11px] font-semibold text-navy mt-0.5">Satisfacción</p>
+                </div>
+              </div>
+
+              <div class="bg-navy rounded-xl p-4 text-surface flex flex-col gap-2">
+                <p class="font-mono text-[10px] uppercase tracking-wider text-cyan">Fórmulas de cálculo</p>
+                <div class="bg-navy-soft rounded-lg px-3 py-2 font-mono text-[11px] text-surface">
+                  <span class="text-success font-semibold">Tasa de éxito</span> = (Tareas completadas correctamente / Tareas intentadas) × 100
+                </div>
+                <div class="bg-navy-soft rounded-lg px-3 py-2 font-mono text-[11px] text-surface">
+                  <span class="text-cyan font-semibold">Tiempo de ejecución</span> = Tiempo transcurrido para completar una tarea
+                </div>
+                <div class="bg-navy-soft rounded-lg px-3 py-2 font-mono text-[11px] text-surface">
+                  <span class="text-warning font-semibold">Tasa de errores</span> = (Errores observados / Tareas intentadas) × 100
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Technical Analysis + Priority Levels -->
+            <div class="col-span-5 flex flex-col gap-3">
+              <div class="bg-surface-alt rounded-xl border border-line p-3.5">
+                <p class="font-mono text-[10px] uppercase tracking-wider text-tech font-semibold mb-2">Análisis técnico LoRa</p>
+                <div class="grid grid-cols-2 gap-1.5 text-xs text-navy">
+                  <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>Alcance LoRa</span>
+                  <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>Latencia de envío</span>
+                  <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>Pérdida de paquetes</span>
+                  <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>Calidad de señal</span>
+                  <span class="col-span-2 flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Autonomía energética (batería/solar)</span>
+                </div>
+              </div>
+
+              <div class="bg-surface-alt rounded-xl border border-line p-3.5">
+                <p class="font-mono text-[10px] uppercase tracking-wider text-ink-muted font-semibold mb-2">Priorización de problemas</p>
+                <div class="flex flex-col gap-1.5 text-xs">
+                  <div class="flex items-center justify-between bg-surface px-2.5 py-1.5 rounded border border-warning">
+                    <span class="font-semibold text-navy">Prioridad Alta</span>
+                    <span class="text-[11px] text-warning font-mono">Bloqueo / Alerta crítica</span>
+                  </div>
+                  <div class="flex items-center justify-between bg-surface px-2.5 py-1.5 rounded border border-tech/40">
+                    <span class="font-semibold text-navy">Prioridad Media</span>
+                    <span class="text-[11px] text-tech font-mono">Fricción operativa</span>
+                  </div>
+                  <div class="flex items-center justify-between bg-surface px-2.5 py-1.5 rounded border border-line">
+                    <span class="font-semibold text-navy">Prioridad Baja</span>
+                    <span class="text-[11px] text-ink-muted font-mono">Ajuste menor / visual</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>PASO 6 · 10 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 11: PASO 7 ACEPTACIÓN ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface p-8 lg:p-10" data-title="Paso 7: Aceptación y Mejora Continua" data-section="3">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">10 · Paso 7</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">Validar, corregir y volver a evaluar</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-success-light text-success text-xs font-semibold">Ciclo Iterativo</span>
+          </div>
+
+          <div class="flex flex-col gap-4 my-auto">
+            <!-- Continuous Improvement Cycle -->
+            <div class="bg-navy rounded-xl p-4 text-surface flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-navy-soft text-xs font-medium"><span class="text-cyan font-mono">1</span>Evaluar</div>
+              <span class="material-symbols-outlined text-cyan text-[18px]">arrow_forward</span>
+              <div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-navy-soft text-xs font-medium"><span class="text-warning font-mono">2</span>Detectar problemas</div>
+              <span class="material-symbols-outlined text-cyan text-[18px]">arrow_forward</span>
+              <div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-navy-soft text-xs font-medium"><span class="text-tech font-mono">3</span>Aplicar mejoras</div>
+              <span class="material-symbols-outlined text-cyan text-[18px]">arrow_forward</span>
+              <div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-navy-soft text-xs font-medium"><span class="text-cyan font-mono">4</span>Repetir pruebas</div>
+              <span class="material-symbols-outlined text-cyan text-[18px]">arrow_forward</span>
+              <div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-success text-surface text-xs font-semibold"><span class="font-mono">5</span>Validar aceptación</div>
+            </div>
+
+            <!-- 6 Proposed Acceptance Criteria -->
+            <div class="grid grid-cols-3 gap-3">
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-success text-[20px]">verified</span>
+                <p class="text-xs text-navy"><strong>≥ 90%</strong> de tareas completadas correctamente.</p>
+              </div>
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-success text-[20px]">gpp_good</span>
+                <p class="text-xs text-navy"><strong>Cero errores críticos</strong> en alertas simuladas.</p>
+              </div>
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-tech text-[20px]">visibility</span>
+                <p class="text-xs text-navy">Interfaces comprensibles y estados identificables.</p>
+              </div>
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-tech text-[20px]">admin_panel_settings</span>
+                <p class="text-xs text-navy">Accesos controlados según el rol del usuario.</p>
+              </div>
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-cyan text-[20px]">history</span>
+                <p class="text-xs text-navy">Registro y trazabilidad completa de operaciones.</p>
+              </div>
+              <div class="bg-surface-alt rounded-xl p-3.5 border border-line flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-cyan text-[20px]">cell_tower</span>
+                <p class="text-xs text-navy">Rendimiento LoRa medido y contrastado con requisitos.</p>
+              </div>
+            </div>
+
+            <!-- Proposed targets disclaimer -->
+            <div class="bg-warning-light border border-warning rounded-lg px-4 py-2.5 flex items-center gap-2.5 text-xs text-navy">
+              <span class="material-symbols-outlined text-warning text-[18px]">flag</span>
+              <span><strong>Metas propuestas:</strong> Estos valores y criterios representan objetivos de aceptación para el piloto, no resultados experimentales ya obtenidos.</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>PASO 7 · 11 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 12: CRONOGRAMA ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-surface p-8 lg:p-10" data-title="Cronograma de Evaluación" data-section="3">
+          <div class="flex items-start justify-between border-b border-line pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-tech font-semibold">11 · Planificación Temporal</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-navy mt-0.5">Organización del proceso</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-tech-light text-tech text-xs font-mono">4 SEMANAS DE EJECUCIÓN</span>
+          </div>
+
+          <div class="grid grid-cols-4 gap-4 my-auto items-stretch">
+            <div class="bg-navy text-surface rounded-xl p-5 flex flex-col justify-between gap-4">
+              <div>
+                <span class="font-mono text-xs text-cyan uppercase tracking-wider">Semana 1</span>
+                <h3 class="font-headline text-lg mt-1">Pasos 1 y 2</h3>
+                <p class="text-xs text-surface/80 mt-2 leading-relaxed">Definición de alcance, perfiles de usuario, tareas críticas e indicadores.</p>
+              </div>
+              <div class="pt-3 border-t border-navy-soft flex items-center justify-between text-[11px] font-mono text-cyan">
+                <span>FASE INICIAL</span>
+                <span class="material-symbols-outlined text-[18px]">looks_one</span>
+              </div>
+            </div>
+
+            <div class="bg-surface-alt rounded-xl border border-tech/40 p-5 flex flex-col justify-between gap-4">
+              <div>
+                <span class="font-mono text-xs text-tech uppercase tracking-wider font-semibold">Semana 2</span>
+                <h3 class="font-headline text-lg text-navy mt-1">Pasos 3 y 4</h3>
+                <p class="text-xs text-ink-muted mt-2 leading-relaxed">Selección de métodos, diseño de instrumentos, ambiente y participantes.</p>
+              </div>
+              <div class="pt-3 border-t border-line flex items-center justify-between text-[11px] font-mono text-tech">
+                <span>PREPARACIÓN</span>
+                <span class="material-symbols-outlined text-[18px]">looks_two</span>
+              </div>
+            </div>
+
+            <div class="bg-surface-alt rounded-xl border border-cyan p-5 flex flex-col justify-between gap-4">
+              <div>
+                <span class="font-mono text-xs text-tech uppercase tracking-wider font-semibold">Semana 3</span>
+                <h3 class="font-headline text-lg text-navy mt-1">Paso 5</h3>
+                <p class="text-xs text-ink-muted mt-2 leading-relaxed">Ejecución de pruebas Web, CRM, ERP y simulaciones controladas LoRa.</p>
+              </div>
+              <div class="pt-3 border-t border-line flex items-center justify-between text-[11px] font-mono text-tech">
+                <span>EJECUCIÓN</span>
+                <span class="material-symbols-outlined text-[18px]">looks_3</span>
+              </div>
+            </div>
+
+            <div class="bg-surface-alt rounded-xl border border-success p-5 flex flex-col justify-between gap-4">
+              <div>
+                <span class="font-mono text-xs text-success uppercase tracking-wider font-semibold">Semana 4</span>
+                <h3 class="font-headline text-lg text-navy mt-1">Pasos 6 y 7</h3>
+                <p class="text-xs text-ink-muted mt-2 leading-relaxed">Análisis de resultados, priorización de hallazgos, correcciones y aceptación inicial.</p>
+              </div>
+              <div class="pt-3 border-t border-line flex items-center justify-between text-[11px] font-mono text-success">
+                <span>VALIDACIÓN</span>
+                <span class="material-symbols-outlined text-[18px]">looks_4</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-line text-[11px] font-mono text-ink-muted">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>CRONOGRAMA · 12 / 13</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 13: CONCLUSIÓN ==================== -->
+        <section class="slide w-full h-full flex-col justify-between bg-navy bg-tech-grid text-surface p-8 lg:p-10" data-title="Conclusión" data-section="3">
+          <div class="flex items-start justify-between border-b border-navy-soft pb-3">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-cyan font-semibold">12 · Cierre</span>
+              <h2 class="font-headline text-2xl lg:text-3xl text-surface mt-0.5">La evaluación como garantía de calidad</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-success/20 border border-success text-success text-xs font-mono">ECOSISTEMA CONECTADO</span>
+          </div>
+
+          <div class="grid grid-cols-12 gap-6 items-center my-auto">
+            <div class="col-span-7 flex flex-col gap-3.5">
+              <div class="bg-navy-soft rounded-xl p-4 border border-line/10 flex items-start gap-3">
+                <span class="material-symbols-outlined text-cyan text-[22px] shrink-0">verified</span>
+                <p class="text-sm text-surface/90">Un sistema de emergencia debe ser <strong>técnicamente confiable</strong> en campo y en comunicaciones.</p>
+              </div>
+              <div class="bg-navy-soft rounded-xl p-4 border border-line/10 flex items-start gap-3">
+                <span class="material-symbols-outlined text-tech text-[22px] shrink-0">touch_app</span>
+                <p class="text-sm text-surface/90">Sus interfaces deben permitir que las personas actúen de manera <strong>clara y eficiente</strong>.</p>
+              </div>
+              <div class="bg-navy-soft rounded-xl p-4 border border-line/10 flex items-start gap-3">
+                <span class="material-symbols-outlined text-success text-[22px] shrink-0">autorenew</span>
+                <p class="text-sm text-surface/90">La evaluación debe continuar después de las primeras pruebas mediante <strong>mejoras constantes</strong>.</p>
+              </div>
+
+              <blockquote class="bg-navy-deep rounded-xl p-4 border-l-4 border-success mt-1">
+                <p class="font-headline text-sm lg:text-base text-surface leading-relaxed text-pretty">
+                  &#34;Evaluar Clic Seguro significa comprobar que la tecnología no solamente transmite una alerta, sino que permite a las personas utilizarla de manera efectiva, comprensible y segura&#34;.
+                </p>
+              </blockquote>
+            </div>
+
+            <!-- Final Connected Ecosystem Illustration -->
+            <div class="col-span-5 bg-navy-deep/80 rounded-2xl border border-success/40 p-5 flex flex-col gap-3">
+              <p class="font-mono text-[10px] uppercase tracking-wider text-success text-center">Ecosistema Clic Seguro Operativo</p>
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between bg-navy-soft rounded-lg p-3 border border-cyan/30">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-warning">emergency</span>
+                    <span class="text-xs font-medium">Nodos de Campo LoRa</span>
+                  </div>
+                  <span class="font-mono text-[10px] text-success">ACTIVO</span>
+                </div>
+                <div class="flex justify-center">
+                  <span class="material-symbols-outlined text-cyan text-[18px]">south</span>
+                </div>
+                <div class="flex items-center justify-between bg-navy-soft rounded-lg p-3 border border-tech/40">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-cyan">router</span>
+                    <span class="text-xs font-medium">Gateway Receptor</span>
+                  </div>
+                  <span class="font-mono text-[10px] text-cyan">ENLACE OK</span>
+                </div>
+                <div class="flex justify-center">
+                  <span class="material-symbols-outlined text-cyan text-[18px]">south</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center">
+                  <div class="bg-tech/30 rounded-lg p-2 border border-tech">
+                    <span class="material-symbols-outlined text-surface text-[18px]">dashboard</span>
+                    <p class="text-[10px] font-mono mt-0.5">WEB</p>
+                  </div>
+                  <div class="bg-tech/30 rounded-lg p-2 border border-cyan/50">
+                    <span class="material-symbols-outlined text-surface text-[18px]">support_agent</span>
+                    <p class="text-[10px] font-mono mt-0.5">CRM</p>
+                  </div>
+                  <div class="bg-success/30 rounded-lg p-2 border border-success">
+                    <span class="material-symbols-outlined text-surface text-[18px]">inventory_2</span>
+                    <p class="text-[10px] font-mono mt-0.5">ERP</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2.5 border-t border-navy-soft text-[11px] font-mono text-surface/65">
+            <span>CLIC SEGURO · PLAN DE EVALUACIÓN DE 7 PASOS</span>
+            <span>CONCLUSIÓN · 13 / 13</span>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- BOTTOM PRESENTATION NAVIGATION BAR -->
+    <footer class="w-full max-w-[1220px] mx-auto bg-navy rounded-xl px-4 py-2.5 border border-navy-soft flex items-center justify-between gap-4 text-surface">
+      <button id="btn-prev" type="button" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-navy-soft hover:bg-tech disabled:bg-navy-deep disabled:text-surface/65 disabled:pointer-events-none text-xs font-medium transition-colors">
+        <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+        <span>Anterior</span>
+      </button>
+
+      <!-- Progress Bar + Slide Dots + Counter -->
+      <div class="flex-1 flex flex-col gap-1.5 max-w-xl">
+        <div class="flex items-center justify-between text-[11px] font-mono text-surface/75">
+          <span id="current-slide-title" class="truncate max-w-[260px]">Portada</span>
+          <span id="slide-counter" class="tabular-nums text-cyan font-semibold">01 / 13</span>
+        </div>
+        <div class="w-full h-1.5 bg-navy-deep rounded-full overflow-hidden">
+          <div id="progress-fill" class="h-full bg-cyan transition-all duration-300" style="width: 7.69%;"></div>
+        </div>
+        <div id="slide-dots" class="flex items-center justify-between gap-1 pt-0.5"></div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <span class="hidden lg:inline font-mono text-[10px] text-surface/50">← → Navegar · F Pantalla completa</span>
+        <button id="btn-next" type="button" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-tech hover:bg-cyan hover:text-navy disabled:bg-navy-deep disabled:text-surface/65 disabled:pointer-events-none text-xs font-medium transition-colors">
+          <span>Siguiente</span>
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const total = slides.length;
+      let current = 0;
+
+      const btnPrev = document.getElementById('btn-prev');
+      const btnNext = document.getElementById('btn-next');
+      const counter = document.getElementById('slide-counter');
+      const titleEl = document.getElementById('current-slide-title');
+      const progressFill = document.getElementById('progress-fill');
+      const dotsContainer = document.getElementById('slide-dots');
+      const sectionBtns = Array.from(document.querySelectorAll('.section-btn'));
+      const btnIndex = document.getElementById('btn-index');
+      const btnCloseIndex = document.getElementById('btn-close-index');
+      const indexPopover = document.getElementById('index-popover');
+      const indexList = document.getElementById('index-list');
+      const btnFullscreen = document.getElementById('btn-fullscreen');
+      const fullscreenIcon = document.getElementById('fullscreen-icon');
+      const deckWrapper = document.getElementById('deck-wrapper');
+
+      const sectionStarts = [0, 4, 6, 9];
+
+      // Build slide dots & index list
+      slides.forEach((slide, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.title = `${idx + 1}. ${slide.dataset.title}`;
+        dot.className = 'slide-dot h-1.5 flex-1 rounded-full bg-navy-soft hover:bg-cyan/70 transition-colors';
+        dot.addEventListener('click', () => goTo(idx));
+        dotsContainer.appendChild(dot);
+
+        const item = document.createElement('button');
+        item.type = 'button';
+        item.className = 'index-item text-left px-2.5 py-1.5 rounded-lg hover:bg-surface-alt flex items-center gap-2 text-navy transition-colors';
+        item.innerHTML = `<span class="font-mono text-[10px] text-tech font-semibold">${String(idx + 1).padStart(2, '0')}</span><span class="truncate">${slide.dataset.title}</span>`;
+        item.addEventListener('click', () => {
+          goTo(idx);
+          indexPopover.classList.add('hidden');
+        });
+        indexList.appendChild(item);
+      });
+
+      const dots = Array.from(dotsContainer.querySelectorAll('.slide-dot'));
+      const indexItems = Array.from(indexList.querySelectorAll('.index-item'));
+
+      function goTo(index) {
+        if (index < 0 || index >= total) return;
+        slides[current].classList.remove('active');
+        current = index;
+        slides[current].classList.add('active');
+
+        const num = String(current + 1).padStart(2, '0');
+        counter.textContent = `${num} / ${total}`;
+        titleEl.textContent = slides[current].dataset.title || '';
+        progressFill.style.width = `${((current + 1) / total) * 100}%`;
+
+        btnPrev.disabled = current === 0;
+        btnNext.disabled = current === total - 1;
+
+        dots.forEach((d, i) => {
+          d.classList.toggle('bg-cyan', i === current);
+          d.classList.toggle('bg-navy-soft', i !== current);
+        });
+
+        indexItems.forEach((it, i) => {
+          it.classList.toggle('bg-tech-light', i === current);
+          it.classList.toggle('font-semibold', i === current);
+        });
+
+        const activeSection = Number(slides[current].dataset.section);
+        sectionBtns.forEach((btn, i) => {
+          const isActive = i === activeSection;
+          btn.classList.toggle('bg-tech', isActive);
+          btn.classList.toggle('text-surface', isActive);
+          btn.classList.toggle('text-surface/80', !isActive);
+        });
+      }
+
+      btnPrev.addEventListener('click', () => goTo(current - 1));
+      btnNext.addEventListener('click', () => goTo(current + 1));
+
+      sectionBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const sec = Number(btn.dataset.section);
+          goTo(sectionStarts[sec] || 0);
+        });
+      });
+
+      btnIndex.addEventListener('click', () => {
+        indexPopover.classList.toggle('hidden');
+      });
+      btnCloseIndex.addEventListener('click', () => {
+        indexPopover.classList.add('hidden');
+      });
+
+      function toggleFullscreen() {
+        try {
+          if (!document.fullscreenElement) {
+            if (deckWrapper.requestFullscreen) {
+              deckWrapper.requestFullscreen().catch(() => {});
+            }
+          } else {
+            document.exitFullscreen().catch(() => {});
+          }
+        } catch (e) {}
+      }
+
+      btnFullscreen.addEventListener('click', toggleFullscreen);
+      document.addEventListener('fullscreenchange', () => {
+        fullscreenIcon.textContent = document.fullscreenElement ? 'fullscreen_exit' : 'fullscreen';
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+          e.preventDefault();
+          goTo(current + 1);
+        } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+          e.preventDefault();
+          goTo(current - 1);
+        } else if (e.key === 'f' || e.key === 'F') {
+          toggleFullscreen();
+        }
+      });
+
+      goTo(0);
+    })();
+  </script>
+
+
+</body></html>
